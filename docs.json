@@ -1,0 +1,504 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Governance",
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#7D25DA",
+    "light": "#7D25DA",
+    "dark": "#7D25DA"
+  },
+  "appearance": {
+    "default": "dark"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Governance",
+        "pages": [
+          "overview",
+          "foreword-and-disclaimers"
+        ]
+      },
+      {
+        "group": "Introduction",
+        "pages": [
+          "introduction/governance-at-a-glance",
+          "introduction/a-simple-worked-example",
+          "introduction/common-questions"
+        ]
+      },
+      {
+        "group": "Understanding public decisions",
+        "pages": [
+          "understanding-public-decisions/what-a-decision-does",
+          "understanding-public-decisions/the-shape-of-a-choice",
+          "understanding-public-decisions/from-value-choice-to-calculation",
+          "understanding-public-decisions/separating-the-value-choice-from-the-evidence",
+          "understanding-public-decisions/how-agreed-rules-narrow-future-decisions",
+          "understanding-public-decisions/stakes-reversibility-and-urgency",
+          "understanding-public-decisions/who-proposes-decides-carries-out-and-reviews"
+        ]
+      },
+      {
+        "group": "The decision catalogue",
+        "pages": [
+          "the-decision-catalogue/the-decision-catalogue-at-a-glance",
+          "the-decision-catalogue/constitution-membership-and-political-authority",
+          "the-decision-catalogue/representation-and-participation",
+          "the-decision-catalogue/laws-rights-and-justice",
+          "the-decision-catalogue/revenue-money-and-borrowing",
+          "the-decision-catalogue/public-spending-and-services",
+          "the-decision-catalogue/education-culture-and-language",
+          "the-decision-catalogue/land-infrastructure-and-the-environment",
+          "the-decision-catalogue/economic-rules-organisations-and-technology",
+          "the-decision-catalogue/security-emergencies-and-external-relations",
+          "the-decision-catalogue/public-administration-and-oversight"
+        ]
+      },
+      {
+        "group": "Local, regional and national decisions",
+        "pages": [
+          "local-regional-and-national-decisions/how-to-choose-the-right-level",
+          "local-regional-and-national-decisions/the-case-for-local-and-regional-decisions",
+          "local-regional-and-national-decisions/the-case-for-national-decisions",
+          "local-regional-and-national-decisions/ways-of-dividing-power-within-a-nation",
+          "local-regional-and-national-decisions/sharing-a-decision-between-levels",
+          "local-regional-and-national-decisions/choosing-where-to-live-and-the-right-to-leave",
+          "local-regional-and-national-decisions/experimentation-learning-and-wider-adoption"
+        ]
+      },
+      {
+        "group": "International governance",
+        "pages": [
+          "international-governance/what-needs-deciding-between-nations",
+          "international-governance/forms-of-international-cooperation",
+          "international-governance/decision-rules-and-voting-weight-between-nations"
+        ]
+      },
+      {
+        "group": "Governing public revenue and spending",
+        "pages": [
+          "governing-public-revenue-and-spending/which-revenue-decisions-remain-open",
+          "governing-public-revenue-and-spending/how-communities-allocate-public-funds",
+          "governing-public-revenue-and-spending/sharing-revenue-between-communities"
+        ]
+      },
+      {
+        "group": "Governance systems",
+        "pages": [
+          "governance-systems/governance-systems-compared",
+          "governance-systems/direct-democracy",
+          "governance-systems/representative-democracy-and-republics",
+          "governance-systems/delegative-democracy",
+          "governance-systems/citizens-assemblies-and-sortition",
+          "governance-systems/expert-agencies-and-independent-bodies",
+          "governance-systems/checks-balances-and-minority-protection",
+          "governance-systems/agendas-proposals-and-amendments",
+          "governance-systems/combining-systems-at-each-level"
+        ]
+      },
+      {
+        "group": "Voting and participation",
+        "pages": [
+          "voting-and-participation/when-should-a-decision-go-to-a-vote",
+          "voting-and-participation/who-votes-and-with-what-weight",
+          "voting-and-participation/expressive-voting-for-public-decisions",
+          "voting-and-participation/voting-methods-compared",
+          "voting-and-participation/referendums-thresholds-and-quorums",
+          "voting-and-participation/electing-representatives",
+          "voting-and-participation/voting-on-budgets-and-project-lists",
+          "voting-and-participation/flexible-delegation",
+          "voting-and-participation/secret-ballots-verifiable-counts-and-coercion",
+          "voting-and-participation/matching-the-voting-method-to-the-decision-and-its-scale"
+        ]
+      },
+      {
+        "group": "Delivery, accountability and review",
+        "pages": [
+          "delivery-accountability-and-review/carrying-out-a-public-decision",
+          "delivery-accountability-and-review/giving-reasons-and-keeping-a-public-record",
+          "delivery-accountability-and-review/following-public-money-from-approval-to-results",
+          "delivery-accountability-and-review/challenging-a-decision-or-changing-a-rule",
+          "delivery-accountability-and-review/capture-and-concentrated-influence",
+          "delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority"
+        ]
+      },
+      {
+        "group": "Superintelligence and public decisions",
+        "pages": [
+          "superintelligence-and-public-decisions/which-public-decisions-superintelligence-could-take-on",
+          "superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people",
+          "superintelligence-and-public-decisions/from-advice-to-authorised-action",
+          "superintelligence-and-public-decisions/keeping-human-confirmation-meaningful",
+          "superintelligence-and-public-decisions/monitoring-fail-safes-and-recovery",
+          "superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning",
+          "superintelligence-and-public-decisions/who-controls-public-ai-systems",
+          "superintelligence-and-public-decisions/ai-assistance-for-voters-and-representatives"
+        ]
+      },
+      {
+        "group": "Worked examples",
+        "pages": [
+          "worked-examples/five-decisions-put-to-the-test",
+          "worked-examples/moving-to-new-arrangements-in-stages"
+        ]
+      },
+      {
+        "group": "Governance in practice",
+        "pages": [
+          "governance-in-practice/direct-democracy-in-switzerland",
+          "governance-in-practice/participatory-budgeting-citizens-assemblies-and-voting-reforms",
+          "governance-in-practice/automated-decisions-in-government"
+        ]
+      },
+      {
+        "group": "Evidence and open questions",
+        "pages": [
+          "evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain",
+          "evidence-and-open-questions/does-standardisation-reduce-discretion-or-move-it"
+        ]
+      },
+      {
+        "group": "Background",
+        "pages": [
+          "background/a-short-history-of-governance-and-voting"
+        ]
+      },
+      {
+        "group": "Resources",
+        "pages": [
+          "resources/connections-to-related-resources",
+          "resources/glossary",
+          "resources/sources-and-further-reading"
+        ]
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/governance",
+      "destination": "/overview"
+    },
+    {
+      "source": "/governance/overview",
+      "destination": "/overview"
+    },
+    {
+      "source": "/governance/foreword-and-disclaimers",
+      "destination": "/foreword-and-disclaimers"
+    },
+    {
+      "source": "/governance/introduction/governance-at-a-glance",
+      "destination": "/introduction/governance-at-a-glance"
+    },
+    {
+      "source": "/governance/introduction/a-simple-worked-example",
+      "destination": "/introduction/a-simple-worked-example"
+    },
+    {
+      "source": "/governance/introduction/common-questions",
+      "destination": "/introduction/common-questions"
+    },
+    {
+      "source": "/governance/understanding-public-decisions/what-a-decision-does",
+      "destination": "/understanding-public-decisions/what-a-decision-does"
+    },
+    {
+      "source": "/governance/understanding-public-decisions/the-shape-of-a-choice",
+      "destination": "/understanding-public-decisions/the-shape-of-a-choice"
+    },
+    {
+      "source": "/governance/understanding-public-decisions/from-value-choice-to-calculation",
+      "destination": "/understanding-public-decisions/from-value-choice-to-calculation"
+    },
+    {
+      "source": "/governance/understanding-public-decisions/separating-the-value-choice-from-the-evidence",
+      "destination": "/understanding-public-decisions/separating-the-value-choice-from-the-evidence"
+    },
+    {
+      "source": "/governance/understanding-public-decisions/how-agreed-rules-narrow-future-decisions",
+      "destination": "/understanding-public-decisions/how-agreed-rules-narrow-future-decisions"
+    },
+    {
+      "source": "/governance/understanding-public-decisions/stakes-reversibility-and-urgency",
+      "destination": "/understanding-public-decisions/stakes-reversibility-and-urgency"
+    },
+    {
+      "source": "/governance/understanding-public-decisions/who-proposes-decides-carries-out-and-reviews",
+      "destination": "/understanding-public-decisions/who-proposes-decides-carries-out-and-reviews"
+    },
+    {
+      "source": "/governance/the-decision-catalogue/the-decision-catalogue-at-a-glance",
+      "destination": "/the-decision-catalogue/the-decision-catalogue-at-a-glance"
+    },
+    {
+      "source": "/governance/the-decision-catalogue/constitution-membership-and-political-authority",
+      "destination": "/the-decision-catalogue/constitution-membership-and-political-authority"
+    },
+    {
+      "source": "/governance/the-decision-catalogue/representation-and-participation",
+      "destination": "/the-decision-catalogue/representation-and-participation"
+    },
+    {
+      "source": "/governance/the-decision-catalogue/laws-rights-and-justice",
+      "destination": "/the-decision-catalogue/laws-rights-and-justice"
+    },
+    {
+      "source": "/governance/the-decision-catalogue/revenue-money-and-borrowing",
+      "destination": "/the-decision-catalogue/revenue-money-and-borrowing"
+    },
+    {
+      "source": "/governance/the-decision-catalogue/public-spending-and-services",
+      "destination": "/the-decision-catalogue/public-spending-and-services"
+    },
+    {
+      "source": "/governance/the-decision-catalogue/education-culture-and-language",
+      "destination": "/the-decision-catalogue/education-culture-and-language"
+    },
+    {
+      "source": "/governance/the-decision-catalogue/land-infrastructure-and-the-environment",
+      "destination": "/the-decision-catalogue/land-infrastructure-and-the-environment"
+    },
+    {
+      "source": "/governance/the-decision-catalogue/economic-rules-organisations-and-technology",
+      "destination": "/the-decision-catalogue/economic-rules-organisations-and-technology"
+    },
+    {
+      "source": "/governance/the-decision-catalogue/security-emergencies-and-external-relations",
+      "destination": "/the-decision-catalogue/security-emergencies-and-external-relations"
+    },
+    {
+      "source": "/governance/the-decision-catalogue/public-administration-and-oversight",
+      "destination": "/the-decision-catalogue/public-administration-and-oversight"
+    },
+    {
+      "source": "/governance/local-regional-and-national-decisions/how-to-choose-the-right-level",
+      "destination": "/local-regional-and-national-decisions/how-to-choose-the-right-level"
+    },
+    {
+      "source": "/governance/local-regional-and-national-decisions/the-case-for-local-and-regional-decisions",
+      "destination": "/local-regional-and-national-decisions/the-case-for-local-and-regional-decisions"
+    },
+    {
+      "source": "/governance/local-regional-and-national-decisions/the-case-for-national-decisions",
+      "destination": "/local-regional-and-national-decisions/the-case-for-national-decisions"
+    },
+    {
+      "source": "/governance/local-regional-and-national-decisions/ways-of-dividing-power-within-a-nation",
+      "destination": "/local-regional-and-national-decisions/ways-of-dividing-power-within-a-nation"
+    },
+    {
+      "source": "/governance/local-regional-and-national-decisions/sharing-a-decision-between-levels",
+      "destination": "/local-regional-and-national-decisions/sharing-a-decision-between-levels"
+    },
+    {
+      "source": "/governance/local-regional-and-national-decisions/choosing-where-to-live-and-the-right-to-leave",
+      "destination": "/local-regional-and-national-decisions/choosing-where-to-live-and-the-right-to-leave"
+    },
+    {
+      "source": "/governance/local-regional-and-national-decisions/experimentation-learning-and-wider-adoption",
+      "destination": "/local-regional-and-national-decisions/experimentation-learning-and-wider-adoption"
+    },
+    {
+      "source": "/governance/international-governance/what-needs-deciding-between-nations",
+      "destination": "/international-governance/what-needs-deciding-between-nations"
+    },
+    {
+      "source": "/governance/international-governance/forms-of-international-cooperation",
+      "destination": "/international-governance/forms-of-international-cooperation"
+    },
+    {
+      "source": "/governance/international-governance/decision-rules-and-voting-weight-between-nations",
+      "destination": "/international-governance/decision-rules-and-voting-weight-between-nations"
+    },
+    {
+      "source": "/governance/governing-public-revenue-and-spending/which-revenue-decisions-remain-open",
+      "destination": "/governing-public-revenue-and-spending/which-revenue-decisions-remain-open"
+    },
+    {
+      "source": "/governance/governing-public-revenue-and-spending/how-communities-allocate-public-funds",
+      "destination": "/governing-public-revenue-and-spending/how-communities-allocate-public-funds"
+    },
+    {
+      "source": "/governance/governing-public-revenue-and-spending/sharing-revenue-between-communities",
+      "destination": "/governing-public-revenue-and-spending/sharing-revenue-between-communities"
+    },
+    {
+      "source": "/governance/governance-systems/governance-systems-compared",
+      "destination": "/governance-systems/governance-systems-compared"
+    },
+    {
+      "source": "/governance/governance-systems/direct-democracy",
+      "destination": "/governance-systems/direct-democracy"
+    },
+    {
+      "source": "/governance/governance-systems/representative-democracy-and-republics",
+      "destination": "/governance-systems/representative-democracy-and-republics"
+    },
+    {
+      "source": "/governance/governance-systems/delegative-democracy",
+      "destination": "/governance-systems/delegative-democracy"
+    },
+    {
+      "source": "/governance/governance-systems/citizens-assemblies-and-sortition",
+      "destination": "/governance-systems/citizens-assemblies-and-sortition"
+    },
+    {
+      "source": "/governance/governance-systems/expert-agencies-and-independent-bodies",
+      "destination": "/governance-systems/expert-agencies-and-independent-bodies"
+    },
+    {
+      "source": "/governance/governance-systems/checks-balances-and-minority-protection",
+      "destination": "/governance-systems/checks-balances-and-minority-protection"
+    },
+    {
+      "source": "/governance/governance-systems/agendas-proposals-and-amendments",
+      "destination": "/governance-systems/agendas-proposals-and-amendments"
+    },
+    {
+      "source": "/governance/governance-systems/combining-systems-at-each-level",
+      "destination": "/governance-systems/combining-systems-at-each-level"
+    },
+    {
+      "source": "/governance/voting-and-participation/when-should-a-decision-go-to-a-vote",
+      "destination": "/voting-and-participation/when-should-a-decision-go-to-a-vote"
+    },
+    {
+      "source": "/governance/voting-and-participation/who-votes-and-with-what-weight",
+      "destination": "/voting-and-participation/who-votes-and-with-what-weight"
+    },
+    {
+      "source": "/governance/voting-and-participation/expressive-voting-for-public-decisions",
+      "destination": "/voting-and-participation/expressive-voting-for-public-decisions"
+    },
+    {
+      "source": "/governance/voting-and-participation/voting-methods-compared",
+      "destination": "/voting-and-participation/voting-methods-compared"
+    },
+    {
+      "source": "/governance/voting-and-participation/referendums-thresholds-and-quorums",
+      "destination": "/voting-and-participation/referendums-thresholds-and-quorums"
+    },
+    {
+      "source": "/governance/voting-and-participation/electing-representatives",
+      "destination": "/voting-and-participation/electing-representatives"
+    },
+    {
+      "source": "/governance/voting-and-participation/voting-on-budgets-and-project-lists",
+      "destination": "/voting-and-participation/voting-on-budgets-and-project-lists"
+    },
+    {
+      "source": "/governance/voting-and-participation/flexible-delegation",
+      "destination": "/voting-and-participation/flexible-delegation"
+    },
+    {
+      "source": "/governance/voting-and-participation/secret-ballots-verifiable-counts-and-coercion",
+      "destination": "/voting-and-participation/secret-ballots-verifiable-counts-and-coercion"
+    },
+    {
+      "source": "/governance/voting-and-participation/matching-the-voting-method-to-the-decision-and-its-scale",
+      "destination": "/voting-and-participation/matching-the-voting-method-to-the-decision-and-its-scale"
+    },
+    {
+      "source": "/governance/delivery-accountability-and-review/carrying-out-a-public-decision",
+      "destination": "/delivery-accountability-and-review/carrying-out-a-public-decision"
+    },
+    {
+      "source": "/governance/delivery-accountability-and-review/giving-reasons-and-keeping-a-public-record",
+      "destination": "/delivery-accountability-and-review/giving-reasons-and-keeping-a-public-record"
+    },
+    {
+      "source": "/governance/delivery-accountability-and-review/following-public-money-from-approval-to-results",
+      "destination": "/delivery-accountability-and-review/following-public-money-from-approval-to-results"
+    },
+    {
+      "source": "/governance/delivery-accountability-and-review/challenging-a-decision-or-changing-a-rule",
+      "destination": "/delivery-accountability-and-review/challenging-a-decision-or-changing-a-rule"
+    },
+    {
+      "source": "/governance/delivery-accountability-and-review/capture-and-concentrated-influence",
+      "destination": "/delivery-accountability-and-review/capture-and-concentrated-influence"
+    },
+    {
+      "source": "/governance/delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority",
+      "destination": "/delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority"
+    },
+    {
+      "source": "/governance/superintelligence-and-public-decisions/which-public-decisions-superintelligence-could-take-on",
+      "destination": "/superintelligence-and-public-decisions/which-public-decisions-superintelligence-could-take-on"
+    },
+    {
+      "source": "/governance/superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people",
+      "destination": "/superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people"
+    },
+    {
+      "source": "/governance/superintelligence-and-public-decisions/from-advice-to-authorised-action",
+      "destination": "/superintelligence-and-public-decisions/from-advice-to-authorised-action"
+    },
+    {
+      "source": "/governance/superintelligence-and-public-decisions/keeping-human-confirmation-meaningful",
+      "destination": "/superintelligence-and-public-decisions/keeping-human-confirmation-meaningful"
+    },
+    {
+      "source": "/governance/superintelligence-and-public-decisions/monitoring-fail-safes-and-recovery",
+      "destination": "/superintelligence-and-public-decisions/monitoring-fail-safes-and-recovery"
+    },
+    {
+      "source": "/governance/superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning",
+      "destination": "/superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning"
+    },
+    {
+      "source": "/governance/superintelligence-and-public-decisions/who-controls-public-ai-systems",
+      "destination": "/superintelligence-and-public-decisions/who-controls-public-ai-systems"
+    },
+    {
+      "source": "/governance/superintelligence-and-public-decisions/ai-assistance-for-voters-and-representatives",
+      "destination": "/superintelligence-and-public-decisions/ai-assistance-for-voters-and-representatives"
+    },
+    {
+      "source": "/governance/worked-examples/five-decisions-put-to-the-test",
+      "destination": "/worked-examples/five-decisions-put-to-the-test"
+    },
+    {
+      "source": "/governance/worked-examples/moving-to-new-arrangements-in-stages",
+      "destination": "/worked-examples/moving-to-new-arrangements-in-stages"
+    },
+    {
+      "source": "/governance/governance-in-practice/direct-democracy-in-switzerland",
+      "destination": "/governance-in-practice/direct-democracy-in-switzerland"
+    },
+    {
+      "source": "/governance/governance-in-practice/participatory-budgeting-citizens-assemblies-and-voting-reforms",
+      "destination": "/governance-in-practice/participatory-budgeting-citizens-assemblies-and-voting-reforms"
+    },
+    {
+      "source": "/governance/governance-in-practice/automated-decisions-in-government",
+      "destination": "/governance-in-practice/automated-decisions-in-government"
+    },
+    {
+      "source": "/governance/evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain",
+      "destination": "/evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain"
+    },
+    {
+      "source": "/governance/evidence-and-open-questions/does-standardisation-reduce-discretion-or-move-it",
+      "destination": "/evidence-and-open-questions/does-standardisation-reduce-discretion-or-move-it"
+    },
+    {
+      "source": "/governance/background/a-short-history-of-governance-and-voting",
+      "destination": "/background/a-short-history-of-governance-and-voting"
+    },
+    {
+      "source": "/governance/resources/connections-to-related-resources",
+      "destination": "/resources/connections-to-related-resources"
+    },
+    {
+      "source": "/governance/resources/glossary",
+      "destination": "/resources/glossary"
+    },
+    {
+      "source": "/governance/resources/sources-and-further-reading",
+      "destination": "/resources/sources-and-further-reading"
+    }
+  ]
+}
