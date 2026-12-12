@@ -9,7 +9,7 @@ description: >-
 
 Every system of decision-making can be abused by those who hold power within it. Checks and balances spread power so that no single person, body or majority can act without restraint. They matter most where a majority could impose serious harm on a minority that cannot easily leave.
 
-
+<br>
 
 ## The main tools
 
@@ -22,7 +22,7 @@ Every system of decision-making can be abused by those who hold power within it.
 | Consent from more than one community | Requires agreement from each of several groups, not just a combined majority   | Swiss constitutional amendments, which need a majority of voters and of cantons; cross-community consent in Northern Ireland |
 | Protected rights                     | Place some matters beyond the reach of ordinary majorities                     | A bill of rights enforced by courts                                                                                          |
 
-
+<br>
 
 ## When a majority could impose concentrated harm
 
@@ -35,13 +35,13 @@ Protections can scale with the harm:
 * **Consent from the group affected**, where the harm would be serious and lasting. Northern Ireland's 1998 agreement requires key decisions in its assembly to have support from both unionist and nationalist members. Belgium lets three-quarters of either language group's members of parliament suspend a bill they believe would seriously harm relations between the communities.
 * **Universal protections** that no majority at any level can remove. Which protections could apply everywhere is covered by [Law](https://law.politics2.org).
 
-
+<br>
 
 ## The cost of too many checks
 
 Every check is also a way to block. If every group can veto every decision, nothing changes, and the status quo, which may itself be unfair, wins by default. Good design limits vetoes to decisions where the harm is serious, lasting and concentrated, and leaves ordinary decisions to ordinary majorities.
 
-
+<br>
 
 ## Checks that do not depend on law alone
 

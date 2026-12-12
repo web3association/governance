@@ -8,7 +8,7 @@ description: >-
 
 Decisions taken close to the people they affect have three main advantages: self-determination, a better match to local knowledge and preferences, and the diversity of outcome that separate communities allow. They also tend to be easier to hold to account. Each advantage has limits, set out at the end of this page and in [the case for national decisions](the-case-for-national-decisions.md).
 
-
+<br>
 
 ## Self-determination
 
@@ -16,7 +16,7 @@ People who share a place have a strong claim to govern what affects only them. A
 
 The same idea applies between nations. Which communities can claim self-government as nations is covered by [Nationalism](https://docs.nationalism.io).
 
-
+<br>
 
 ## Matching decisions to knowledge and preferences
 
@@ -24,7 +24,7 @@ Local decision-makers know which roads flood, which schools are full and what a 
 
 The economist Wallace Oates set out this argument formally in 1972. Where a service has no effects outside an area and providing it centrally brings no savings, letting each area choose its own level of provision is at least as efficient as one level for everyone.
 
-
+<br>
 
 ## Diversity of outcome
 
@@ -34,13 +34,13 @@ When communities choose differently:
 * **Everyone can learn.** Different choices produce evidence of what works. See [experimentation, learning and wider adoption](experimentation-learning-and-wider-adoption.md).
 * **Mistakes stay small.** A bad rule in one region harms one region rather than the whole nation.
 
-
+<br>
 
 ## Accountability
 
 The chain from voter to decision is shorter at local level, and the results are easier to see and to attribute. This advantage depends on the level that decides also raising most of its own money. When local bodies spend money raised nationally, they can blame the centre for shortfalls, and the centre can blame them for poor delivery. See [sharing revenue between communities](../governing-public-revenue-and-spending/sharing-revenue-between-communities.md).
 
-
+<br>
 
 ## Limits
 
@@ -50,7 +50,7 @@ The chain from voter to decision is shorter at local level, and the results are 
 * **Local minorities.** A local majority can impose harm on a local minority, which is why some protections must apply everywhere. Which laws could apply everywhere is covered by [Law](https://law.politics2.org).
 * **Unequal resources.** Richer areas can afford more, so local choice can widen inequality unless regions agree to share some revenue.
 
-
+<br>
 
 ## Where the case is strongest
 

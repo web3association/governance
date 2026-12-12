@@ -8,7 +8,7 @@ description: >-
 
 A decision only matters once it is carried out. Many fail between approval and delivery because no one was clearly responsible, the money was never set aside or the instructions left too much, or too little, to judgement. A well-made decision names who will deliver it, with what resources, by when and with how much freedom.
 
-
+<br>
 
 ## What every decision should name
 
@@ -21,7 +21,7 @@ A decision only matters once it is carried out. Many fail between approval and d
 | Reporting          | What progress is published and how often                            | Lets problems be seen early                                                                  |
 | Review date        | When the decision will be checked against its purpose               | Ends programmes that no longer work                                                          |
 
-
+<br>
 
 ## How much room for judgement
 
@@ -31,7 +31,7 @@ The right amount depends on the band of the decision, explained in [from value c
 * **Evidence-led decisions under agreed goals (band 4)** leave room on methods but not on the goal itself.
 * **Value choices (band 1)** should be carried out as decided. If the body thinks a decision cannot work, it should say so publicly and return it to the people who made it, not quietly change it.
 
-
+<br>
 
 ## When an authorised service is never provided
 
@@ -42,7 +42,7 @@ Sometimes a decision is approved and funded, but nothing happens. Each decision 
 3. **Residents take the failure to a court or tribunal.** In the UK, for example, a court can make a mandatory order requiring a public body to carry out a legal duty.
 4. **Another body is authorised to deliver instead**, using the same funds, if the failure continues.
 
-
+<br>
 
 ## Delivery by contractors and AI systems
 

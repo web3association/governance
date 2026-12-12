@@ -8,7 +8,7 @@ These pages break down the different decisions a community may need to make and 
 
 _George Lovegrove_
 
-
+<br>
 
 ## Disclaimers
 

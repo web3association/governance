@@ -8,7 +8,7 @@ description: >-
 
 When regions make their own decisions, they can try different approaches and learn from each other. In 1932 the US Supreme Court justice Louis Brandeis described how a single state could act as a laboratory, trying new policies without risk to the rest of the country. But learning has been slow: results take years to appear, are hard to compare and spread unevenly. AI can speed up each step while leaving the choices with each region.
 
-
+<br>
 
 ## What AI can do
 
@@ -20,7 +20,7 @@ When regions make their own decisions, they can try different approaches and lea
 | Compare results       | Compares outcomes across regions, allowing for differences between them | How to weigh the results                       |
 | Spread findings       | Tells each region what others have learned that is relevant to it       | Whether to change course                       |
 
-
+<br>
 
 ## Guidance, not instruction
 
@@ -32,7 +32,7 @@ Guidance drafted nationally helps regions avoid repeating each other's work, but
 
 Where something must be the same everywhere, such as a common safety standard, it should be decided nationally through the usual process for national decisions, not imposed through guidance. See [how to choose the right level](../local-regional-and-national-decisions/how-to-choose-the-right-level.md).
 
-
+<br>
 
 ## Faster learning
 
@@ -41,7 +41,7 @@ Where something must be the same everywhere, such as a common safety standard, i
 * **Shared data**, with personal information protected, so that results can be checked independently.
 * **Quick feedback.** Publishing results as they come in, rather than years later, lets other regions act sooner.
 
-
+<br>
 
 ## Risks
 

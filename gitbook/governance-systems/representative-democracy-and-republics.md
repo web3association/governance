@@ -8,7 +8,7 @@ description: >-
 
 In representative democracy, voters choose people to make decisions on their behalf for a fixed term. It is the main form of government in most democracies today, because it lets a large population take part without every person deciding every question.
 
-
+<br>
 
 ## Democracy and republic are different ideas
 
@@ -17,7 +17,7 @@ In representative democracy, voters choose people to make decisions on their beh
 
 A country can be both, as France and the United States are. It can be a democracy without being a republic: the United Kingdom, Japan and Sweden are democracies with hereditary monarchs who hold little or no political power. And a country can call itself a republic without being a democracy, if it holds no free elections.
 
-
+<br>
 
 ## Parliamentary and presidential systems
 
@@ -29,7 +29,7 @@ A country can be both, as France and the United States are. It can be a democrac
 
 Parliamentary systems join the executive and the legislature, which makes government decisive but can concentrate power. Presidential systems separate them, which strengthens checks but can lead to deadlock.
 
-
+<br>
 
 ## What representatives are for
 
@@ -42,7 +42,7 @@ Representatives do things that are hard to do any other way:
 * **Scrutiny** of the executive and of agencies, through questions, committees and hearings.
 * **Clear responsibility.** Voters know whom to blame and can remove them.
 
-
+<br>
 
 ## Weaknesses
 
@@ -51,7 +51,7 @@ Representatives do things that are hard to do any other way:
 * **Lobbying and funding.** Organised interests with money gain access that ordinary voters lack.
 * **Career incentives.** Representatives may favour what helps their re-election over what serves the public in the long run.
 
-
+<br>
 
 ## The changing role of representatives
 

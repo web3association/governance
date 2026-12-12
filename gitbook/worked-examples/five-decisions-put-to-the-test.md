@@ -9,7 +9,7 @@ description: >-
 
 Ideas about bands, shapes and levels are easiest to judge on real cases. The five decisions below differ in their band, their shape, their stakes and the level at which they arise. For each, a fitting arrangement is set out alongside a plausible wrong one, to show how much depends on who decides and how.
 
-
+<br>
 
 ## A local value choice
 
@@ -20,7 +20,7 @@ A town is deciding whether to turn its main shopping street into a pedestrian zo
 * **Plausible wrong arrangement:** a transport agency decides on traffic models alone. The models answer the factual questions well but cannot say how much residents value a quieter street against easier parking.
 * **Why it matters:** the decision is mainly about what kind of place residents want, so residents should make it.
 
-
+<br>
 
 ## A costed budget
 
@@ -31,7 +31,7 @@ A city has €2 million for neighbourhood projects. Forty proposals cost between
 * **Plausible wrong arrangement:** funding the most-approved projects first. Two expensive projects backed by the largest neighbourhood take most of the money, and smaller neighbourhoods get almost nothing.
 * **Why it matters:** with unequal costs and distinct groups, simple approval totals let the largest group take most of the budget. See [voting on budgets and project lists](../voting-and-participation/voting-on-budgets-and-project-lists.md).
 
-
+<br>
 
 ## A cross-border agreement
 
@@ -42,7 +42,7 @@ Two regions in neighbouring countries share a river. Factories upstream pollute 
 * **Plausible wrong arrangement:** the upstream region sets the limits alone, or the downstream city holds a referendum that binds nobody upstream.
 * **Why it matters:** the decision falls on people in two jurisdictions, so neither can settle it alone. See [what needs deciding between nations](../international-governance/what-needs-deciding-between-nations.md).
 
-
+<br>
 
 ## An urgent but reversible action
 
@@ -53,7 +53,7 @@ An inspection finds that a road bridge may be unsafe.
 * **Plausible wrong arrangement:** waiting for the next council meeting before closing the bridge, or letting the emergency closure become permanent without review.
 * **Why it matters:** urgency justifies quick action, but only for the part of the decision that cannot wait. See [emergency powers and the return to ordinary authority](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md).
 
-
+<br>
 
 ## A rule that seriously affects one person
 
@@ -64,7 +64,7 @@ An automated data match suggests that a resident receiving housing support has u
 * **Plausible wrong arrangement:** stopping payment automatically and requiring the resident to prove the data wrong. Australia's Robodebt scheme worked in a similar way and was later found to be unlawful.
 * **Why it matters:** a rule may be fair while its application to one person is wrong. See [automated decisions in government](../governance-in-practice/automated-decisions-in-government.md).
 
-
+<br>
 
 ## What the five show
 

@@ -9,7 +9,7 @@ description: >-
 
 Some decisions are best taken by specialists working at arm's length from elected politicians, within a mandate those politicians set. Central banks, valuation offices, electoral commissions and competition authorities all work this way. The arrangement trades some direct democratic control for competence, consistency and credibility.
 
-
+<br>
 
 ## Examples
 
@@ -24,7 +24,7 @@ Some decisions are best taken by specialists working at arm's length from electe
 
 The Bank of England has set interest rates since 1997 to meet an inflation target chosen by the government, a model that many countries have copied.
 
-
+<br>
 
 ## When delegation to experts makes sense
 
@@ -35,7 +35,7 @@ The Bank of England has set interest rates since 1997 to meet an inflation targe
 
 Delegation does not suit value choices. When an agency's decisions start to settle who wins and who loses in ways its mandate did not foresee, the question should return to elected bodies.
 
-
+<br>
 
 ## Keeping experts accountable
 
@@ -48,7 +48,7 @@ In his 2018 book Unelected Power, Paul Tucker, a former deputy governor of the B
 5. **An override procedure.** Elected representatives can direct the body in exceptional circumstances, openly and with reasons. The UK Treasury holds such a power over the Bank of England's interest-rate decisions.
 6. **Review of the mandate** at set intervals.
 
-
+<br>
 
 ## Risks
 

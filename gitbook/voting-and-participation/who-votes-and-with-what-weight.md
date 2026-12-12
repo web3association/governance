@@ -9,13 +9,13 @@ description: >-
 
 Two questions sit beneath every vote: who may take part, and whether every vote counts the same. Political communities answer them differently from companies, cooperatives and Web3 networks, and the reasons show where weighted votes belong.
 
-
+<br>
 
 ## Equal votes in political communities
 
 A political community makes rules that bind everyone within it, and its members cannot easily leave. Each member bears its decisions in their own life, liberty and property, so each is owed an equal say. Democracies took a long time to accept this fully. The United Kingdom abolished its last extra votes, for university graduates and business owners, in 1948. In 1964 the US Supreme Court required state legislative districts to hold roughly equal numbers of people, so that each vote carried similar weight.
 
-
+<br>
 
 ## Who is eligible
 
@@ -25,7 +25,7 @@ A political community makes rules that bind everyone within it, and its members 
 
 Who counts as a member is itself a decision. See [constitution, membership and political authority](../the-decision-catalogue/constitution-membership-and-political-authority.md).
 
-
+<br>
 
 ## Weighted votes elsewhere
 
@@ -37,13 +37,13 @@ Who counts as a member is itself a decision. See [constitution, membership and p
 | Bodies owned by several councils | By each council's share of funding                 | Councils contribute and are exposed in different amounts                                                                                |
 | International bodies             | By population, contribution or one vote per state  | See [decision rules and voting weight between nations](../international-governance/decision-rules-and-voting-weight-between-nations.md) |
 
-
+<br>
 
 ## Why tax-weighted votes do not suit political communities
 
 In some Web3 networks, members who pay more tax to the network have more say over how it is spent. In a political community the same rule would let wealth buy power over rules that bind everyone, including people who cannot leave. Wealth already brings influence through lobbying and campaign funding, and formal weighting would entrench it. History offers a warning: from 1849 to 1918, Prussia divided voters into three classes, each paying a third of the tax and each choosing the same number of electors, so a small wealthy minority had as much say as most of the population.
 
-
+<br>
 
 ## Where weighted votes remain legitimate in public life
 

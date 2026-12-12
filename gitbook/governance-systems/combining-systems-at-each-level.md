@@ -8,7 +8,7 @@ description: >-
 
 No single system suits every decision, and the right mix changes with the size of the community. A town can hold meetings that a nation cannot. A nation needs specialist agencies that a town can share. This page suggests a starting mix for each level and a way to choose.
 
-
+<br>
 
 ## A starting mix
 
@@ -21,7 +21,7 @@ No single system suits every decision, and the right mix changes with the size o
 | Expert agencies         | Shared with the region                                   | A valuation office and a planning appeals body                | A central bank, an electoral commission, a fiscal council and oversight of public AI systems |
 | Participatory budgeting | A meaningful share of capital spending                   | Regional projects                                             | Rarely suitable                                                                              |
 
-
+<br>
 
 ## Why the mix changes with scale
 
@@ -30,7 +30,7 @@ No single system suits every decision, and the right mix changes with the size o
 * **Need for specialists.** Larger levels handle more technical decisions, which need expert bodies.
 * **Risk of capture.** Small bodies can be dominated by a few local interests, while large bodies attract national lobbying. Different checks suit each.
 
-
+<br>
 
 ## How to choose a mix
 
@@ -42,7 +42,7 @@ No single system suits every decision, and the right mix changes with the size o
 6. **Start from what exists.** Change one part at a time, trying it first in a few places.
 7. **Review the mix** at set intervals.
 
-
+<br>
 
 ## An example
 

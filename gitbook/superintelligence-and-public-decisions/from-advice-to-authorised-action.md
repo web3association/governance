@@ -9,7 +9,7 @@ description: >-
 
 An AI system should earn authority in stages, much as new medicines do. Each stage tests the system under more realistic conditions, and each step forward is confirmed by representatives or by the communities affected. A system that performs poorly at any stage goes back a step or stops.
 
-
+<br>
 
 ## The stages
 
@@ -20,7 +20,7 @@ An AI system should earn authority in stages, much as new medicines do. Each sta
 | Limited pilot      | The system decides for a small area or group, and people can reverse its decisions               | How it performs in practice and how people respond                   | Representatives and the communities in the pilot |
 | Wider use          | The system decides more widely, within a mandate                                                 | Whether results hold at scale                                        | Representatives, with regular review             |
 
-
+<br>
 
 ## What each stage should publish
 
@@ -30,7 +30,7 @@ An AI system should earn authority in stages, much as new medicines do. Each sta
 * **Errors**, with how they were found and corrected.
 * **The decision** to move forward, hold or stop, with reasons.
 
-
+<br>
 
 ## Moving back
 
@@ -43,7 +43,7 @@ A system can be moved back a stage, or stopped, if:
 
 After an update, testing should restart at a stage that matches the size of the change.
 
-
+<br>
 
 ## Why stages matter
 

@@ -8,7 +8,7 @@ description: >-
 
 Most proposals bundle together what people want, what must not happen and how to get there. Separating these parts shows which ones people should choose and which ones evidence can judge. It also shows where a disagreement really lies.
 
-
+<br>
 
 ## Three parts of a proposal
 
@@ -16,7 +16,7 @@ Most proposals bundle together what people want, what must not happen and how to
 * **Limits** are what must not happen along the way: rights that must be respected, budgets that cannot be exceeded and groups that must not be harmed. They come from law and from value choices made earlier.
 * **Means** are the actions expected to achieve the goals within the limits. Evidence can judge them.
 
-
+<br>
 
 ## An example: a congestion charge
 
@@ -30,7 +30,7 @@ Stockholm ran a congestion charge as a trial from January to July 2006, then hel
 
 The trial let people vote on observed results rather than forecasts, which is one of the strongest ways to separate evidence from preference.
 
-
+<br>
 
 ## Three questions that separate them
 
@@ -38,7 +38,7 @@ The trial let people vote on observed results rather than forecasts, which is on
 2. **If everyone shared the same values, would they still disagree?** If so, part of it is a question of evidence.
 3. **What result would change the proposer's mind?** A proposer who can name one is making a claim about evidence. One who cannot may be expressing a value, which is legitimate but should be presented as one.
 
-
+<br>
 
 ## When values hide inside evidence
 
@@ -51,13 +51,13 @@ Technical work often contains value choices that nobody states:
 
 These choices should be stated, explained and authorised by people, not left inside a model.
 
-
+<br>
 
 ## When evidence hides inside values
 
 The opposite also happens. A claim presented as a value, such as "local control produces worse schools", often rests on a factual belief that can be tested. Treating it as a matter of opinion prevents the test.
 
-
+<br>
 
 ## Putting it to use
 

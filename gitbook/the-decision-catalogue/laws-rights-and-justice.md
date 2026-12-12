@@ -8,7 +8,7 @@ description: >-
 
 This subject runs across the whole scale. Recognising a right is a value choice, setting a sentencing range is a mixed judgement and establishing the facts of a case is evidence-led. Most of the work happens in individual cases, where errors fall on one person and routes of appeal matter most.
 
-
+<br>
 
 ## Decisions
 
@@ -23,7 +23,7 @@ This subject runs across the whole scale. Recognising a right is a value choice,
 | LR7 Granting a licence or permit       | Individual case; yes or no                 | 5 where criteria are clear, 4 where judgement is needed                | The level that issues it                | An agency                                        | An appeal tribunal                                    |
 | LR8 Pardons and amnesties              | Individual case or general rule; yes or no | 1–3: mercy and reconciliation are value choices                        | National or regional                    | The executive, subject to published criteria     | Limited review of the procedure                       |
 
-
+<br>
 
 ## Where the bands could move
 
@@ -31,7 +31,7 @@ This subject runs across the whole scale. Recognising a right is a value choice,
 * Sentencing ranges could move towards band 4 if strong evidence linked particular sentences to lower reoffending. The weight given to punishment as such would remain a value choice.
 * Licensing decisions move to band 5 when criteria are precise enough to apply without judgement, which also makes them candidates for automation with a human route of appeal.
 
-
+<br>
 
 ## Related pages
 

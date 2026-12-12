@@ -9,7 +9,7 @@ description: >-
 
 Voting needs two things that pull in different directions. No one should be able to learn or prove how a person voted, yet everyone should be able to check the count. The secret ballot was introduced in the Australian colonies of Victoria and South Australia in 1856 and in the United Kingdom in 1872, to stop employers, landlords and vote buyers from controlling voters.
 
-
+<br>
 
 ## What can be published
 
@@ -18,7 +18,7 @@ Voting needs two things that pull in different directions. No one should be able
 
 Detailed ballots carry a particular risk. A ballot ranking 10 candidates can be filled in over 3.6 million different ways, so a vote buyer can tell someone to use an unusual order and then look for it in published ballot data. Sensible rules include a minimum group size before results are published, combining small districts and publishing full ballot data only where the electorate is large and the ballot simple.
 
-
+<br>
 
 ## Paper and digital voting compared
 
@@ -29,7 +29,7 @@ Detailed ballots carry a particular risk. A ballot ranking 10 candidates can be 
 | Machines at a polling station with a paper record | Fast; the paper allows an audit                                                       | The software must be trusted unless the paper is checked         | Many US states                                                                                                                                                                                         |
 | Internet voting                                   | Convenient and accessible                                                             | Device security, pressure at home and difficulty of verification | Estonia since 2005, where voters can vote again online or on paper and only the last vote counts. Switzerland halted its trials in 2019 after researchers found flaws, and resumed limited use in 2023 |
 
-
+<br>
 
 ## How anyone can check a count
 
@@ -38,7 +38,7 @@ Detailed ballots carry a particular risk. A ballot ranking 10 candidates can be 
 * **End-to-end verifiable systems.** Each voter receives a code that lets them check their ballot was included without revealing how they voted, and anyone can check the total mathematically. Takoma Park, Maryland, used such a system for city elections in 2009.
 * **Totals that can be added up.** Publishing totals at the lowest level that keeps votes secret lets anyone add them up and confirm the overall result.
 
-
+<br>
 
 ## Defences against coercion and vote buying
 

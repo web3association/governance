@@ -8,7 +8,7 @@ description: >-
 
 Once revenue is raised, someone has to decide how it is used. Five approaches are in common use. They differ most in how much of the choice they leave to residents directly.
 
-
+<br>
 
 ## Five approaches
 
@@ -20,7 +20,7 @@ Once revenue is raised, someone has to decide how it is used. Five approaches ar
 | Formula entitlement     | Funds follow an agreed formula, such as an amount per pupil or per patient | Rarely anything once the formula is set                                | School funding formulas                                                                              |
 | Dividend                | Part of the revenue is paid in equal shares to every resident              | How to use their own share                                             | The Alaska Permanent Fund Dividend, paid since 1982                                                  |
 
-
+<br>
 
 ## Strengths and weaknesses
 
@@ -30,7 +30,7 @@ Once revenue is raised, someone has to decide how it is used. Five approaches ar
 * **Formula entitlements** are predictable and hard to capture, but rigid, and the weights in a formula are value choices that can be hard to see.
 * **Dividends** respect each person's own choices and are simple to run, but money paid out cannot fund shared services.
 
-
+<br>
 
 ## Combining them
 
@@ -42,7 +42,7 @@ Most communities combine several approaches:
 * A citizens' assembly when a hard choice divides residents.
 * A dividend from part of the revenue, where people want some of it returned directly.
 
-
+<br>
 
 ## Getting participatory budgeting right
 

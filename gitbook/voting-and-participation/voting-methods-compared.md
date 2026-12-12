@@ -9,7 +9,7 @@ description: >-
 
 No voting method is perfect. In 1951 the economist Kenneth Arrow showed that no method based on rankings can meet a short list of reasonable fairness conditions all at once, and in the 1970s Allan Gibbard and Mark Satterthwaite showed that every method with three or more options can sometimes reward voting tactically. Choosing a method means choosing which weaknesses matter least for the decision in hand. Whichever method is chosen, voters can also give optional feedback on why they voted as they did, as described in [expressive voting for public decisions](expressive-voting-for-public-decisions.md).
 
-
+<br>
 
 ## The main methods
 
@@ -23,7 +23,7 @@ No voting method is perfect. In 1951 the economist Kenneth Arrow showed that no 
 | Score             | Give each option a score                                                                | Highest total wins                                                                                  | Judging and ratings; rarely public office                                 |
 | Quadratic         | Spend an equal budget of credits, where casting n votes for one option costs n² credits | Most votes wins                                                                                     | Colorado's House Democrats used it to rank budget priorities in 2019      |
 
-
+<br>
 
 ## How they compare
 
@@ -37,13 +37,13 @@ No voting method is perfect. In 1951 the economist Kenneth Arrow showed that no 
 | Score             | One or several from many, with strength of feeling | Moderate                   | Encourages giving only top and bottom scores                                   | Yes                                                                          |
 | Quadratic         | Priorities and strength of feeling                 | High                       | Strong in theory, but open to collusion and to people holding several accounts | Yes, if each person is counted once                                          |
 
-
+<br>
 
 ## Why it matters whether local totals can be added
 
 When totals can be added, each polling place can count its own ballots and publish the result, and the overall winner follows from simple addition that anyone can check. With instant runoff this does not work: every voter's full ranking must be brought together and counted centrally, which delays results and makes independent checks harder. For large electorates this is a practical advantage for plurality, approval and score methods.
 
-
+<br>
 
 ## Which to use
 

@@ -9,7 +9,7 @@ description: >-
 
 Nations divide power between levels in several ways. The most important difference between them is not how much power each level holds today but who can change the division tomorrow.
 
-
+<br>
 
 ## The main arrangements
 
@@ -23,7 +23,7 @@ Nations divide power between levels in several ways. The most important differen
 
 Many nations combine several of these, for example a federal system with autonomous regions or special zones inside it.
 
-
+<br>
 
 ## What each arrangement protects and risks
 
@@ -33,7 +33,7 @@ Many nations combine several of these, for example a federal system with autonom
 * **Regional autonomy** fits communities with a distinct identity but can cause resentment elsewhere, for example when members elected in an autonomous region vote on laws that apply only to other regions.
 * **Special jurisdictions** allow new approaches to be tried but risk becoming enclaves with weaker protections. Universal protections should still apply inside them.
 
-
+<br>
 
 ## Keeping the division secure
 
@@ -45,7 +45,7 @@ Five features protect a division of powers from being eroded:
 4. **Regional consent for changes.** Amendments that change the division need the approval of the regions, as Swiss constitutional amendments need a majority of voters and a majority of cantons.
 5. **Revenue of their own.** Powers without the money to use them are weak, so each level needs revenue it controls.
 
-
+<br>
 
 ## Changing boundaries or powers fairly
 

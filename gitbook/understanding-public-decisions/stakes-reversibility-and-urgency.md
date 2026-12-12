@@ -9,7 +9,7 @@ description: >-
 
 The band of a decision says what would settle it. Four further features decide who must authorise the answer, how carefully it must be checked and how it can be challenged.
 
-
+<br>
 
 ## Four questions
 
@@ -18,7 +18,7 @@ The band of a decision says what would settle it. Four further features decide w
 3. **Can it be undone?** A timetable can be changed next month. A demolished building cannot be rebuilt.
 4. **How soon is it needed?** Some decisions can wait for a full process. Others cannot.
 
-
+<br>
 
 ## How each feature changes the process
 
@@ -29,13 +29,13 @@ The band of a decision says what would settle it. Four further features decide w
 | Reversibility        | Easily undone            | Hard or impossible to undo    | A trial first, a waiting period or a supermajority                   |
 | Urgency              | Can wait                 | Needed within days            | Pre-agreed emergency powers that expire automatically                |
 
-
+<br>
 
 ## Concentrated harm
 
 Some decisions benefit many people a little while harming a few people a lot, such as a new road through a village or a waste site next to one neighbourhood. A simple majority will usually approve them. These decisions need extra protection: compensation agreed in advance, a say for the community that bears the cost and an independent review of whether the burden is fair. See [checks, balances and minority protection](../governance-systems/checks-balances-and-minority-protection.md).
 
-
+<br>
 
 ## Combining stakes with the band
 
@@ -47,7 +47,7 @@ Some decisions benefit many people a little while harming a few people a lot, su
 
 The lowest-risk cell, evidence-led and rule-based decisions that are low in stakes and easily reversed, is where automation should start. See [which public decisions superintelligence could take on](../superintelligence-and-public-decisions/which-public-decisions-superintelligence-could-take-on.md).
 
-
+<br>
 
 ## Urgency done well
 

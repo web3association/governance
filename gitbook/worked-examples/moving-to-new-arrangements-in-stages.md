@@ -9,7 +9,7 @@ description: >-
 
 Few communities will adopt new ways of deciding all at once, and they should not. Moving in stages lets a town or region try each change on a small scale, measure what happens and decide whether to go further. Each step should stay reversible until the community has chosen, with full information, to make it permanent.
 
-
+<br>
 
 ## The stages
 
@@ -22,7 +22,7 @@ Few communities will adopt new ways of deciding all at once, and they should not
 | 5. AI advice               | Publish AI analyses alongside officials' advice on selected decisions, without giving AI any authority | How often the analyses differ, and which proves more accurate                                |
 | 6. Binding decisions       | Make selected votes and delegations binding, within agreed limits                                      | The quality of decisions, trust and any signs of capture                                     |
 
-
+<br>
 
 ## Deciding whether to go further
 
@@ -36,7 +36,7 @@ At the end of each stage, a published review should answer these questions:
 
 The decision to go further should be made by representatives together with residents, through a citizens' assembly or an advisory vote, not by the officials running the trial alone.
 
-
+<br>
 
 ## Keeping the way back open
 
@@ -44,7 +44,7 @@ The decision to go further should be made by representatives together with resid
 * **The old process is kept** ready to restart until the new one is made permanent.
 * **Records are kept** in forms that both the old and the new process can use.
 
-
+<br>
 
 ## Lessons from past reforms
 

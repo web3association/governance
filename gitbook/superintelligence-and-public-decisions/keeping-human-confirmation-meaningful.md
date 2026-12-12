@@ -9,7 +9,7 @@ description: >-
 
 Many proposals for AI in government keep a person in the loop to confirm each decision. That protection only works if the person can and does disagree. When recommendations are complex, persuasive and usually right, confirmation can become a formality. Researchers call this automation bias: the tendency to accept a machine's output without enough scrutiny, especially under time pressure.
 
-
+<br>
 
 ## Why confirmation becomes rubber-stamping
 
@@ -21,7 +21,7 @@ Many proposals for AI in government keep a person in the loop to confirm each de
 | Workload            | There are too many decisions to review properly                                                |
 | Blame               | Disagreeing with the system and being wrong is held against the person, while agreeing is safe |
 
-
+<br>
 
 ## Ways to keep it real
 
@@ -33,7 +33,7 @@ Many proposals for AI in government keep a person in the loop to confirm each de
 * **Test cases.** Occasionally include cases where the recommendation is known to be wrong, to check that reviewers catch them.
 * **No penalty for reasonable disagreement.** Judge reviewers on the quality of their reasoning, not on how often they agree with the system.
 
-
+<br>
 
 ## When confirmation is not enough
 
@@ -43,7 +43,7 @@ If a decision is too complex for a person to check, confirmation offers little p
 * **Checking outcomes rather than each decision**, with clear triggers to pause the system. See [monitoring, fail-safes and recovery](monitoring-fail-safes-and-recovery.md).
 * **A route to a person** with authority to change the outcome, for anyone affected.
 
-
+<br>
 
 ## The law on human oversight
 

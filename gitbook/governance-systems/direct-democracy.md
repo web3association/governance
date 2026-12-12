@@ -8,7 +8,7 @@ description: >-
 
 In direct democracy, residents decide proposals themselves rather than leaving them to representatives. It is the oldest form of democracy and remains in regular use, most fully in Switzerland and in many US states and towns.
 
-
+<br>
 
 ## The main forms
 
@@ -20,7 +20,7 @@ In direct democracy, residents decide proposals themselves rather than leaving t
 | Recall               | Voters can remove an official before the end of their term                         | Recall elections in several US states                                                                                           |
 | Town meeting         | Residents meet to debate and vote in person                                        | The open-air assemblies of the Swiss cantons of Appenzell Innerrhoden and Glarus; town meetings in New England                  |
 
-
+<br>
 
 ## Where it works well
 
@@ -29,7 +29,7 @@ In direct democracy, residents decide proposals themselves rather than leaving t
 * **Local questions** that residents understand from daily life.
 * **As a check on representatives.** The possibility of a referendum pushes representatives to seek broad agreement before passing a law.
 
-
+<br>
 
 ## Where it struggles
 
@@ -40,7 +40,7 @@ In direct democracy, residents decide proposals themselves rather than leaving t
 * **Rules that are hard to undo.** In 1978 California voters passed Proposition 13, which capped property taxes and required supermajorities for many tax increases. It still shapes local finance in the state decades later.
 * **Voter fatigue.** Frequent votes on many questions can wear down participation.
 
-
+<br>
 
 ## Design features that help
 

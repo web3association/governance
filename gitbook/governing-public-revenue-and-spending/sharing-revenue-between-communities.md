@@ -8,7 +8,7 @@ description: >-
 
 Revenue bases are spread unevenly. Land in a capital city can be worth many times as much as land in a rural region, so the same rate raises very different sums. Communities can choose to share some of their revenue, to fund national minimums, to support regions hit by shocks or to pay for services they use together. The questions are what to share, by which formula, who decides and how agreements are renewed or left.
 
-
+<br>
 
 ## Why communities share
 
@@ -17,7 +17,7 @@ Revenue bases are spread unevenly. Land in a capital city can be worth many time
 * **Value created by others.** Land values in a city partly reflect national investment, such as a rail line or a university, so some of the revenue they produce has a claim to be shared.
 * **People move.** A region that educates children who then work elsewhere bears costs that others benefit from.
 
-
+<br>
 
 ## Ways of sharing
 
@@ -28,7 +28,7 @@ Revenue bases are spread unevenly. Land in a capital city can be worth many time
 | Tax sharing       | A set share of a national tax goes to regions                                                              | Germany shares its VAT revenue between the federation and its states                                                          |
 | A fund for shocks | Members pay into a fund and draw on it after disasters                                                     | The European Union Solidarity Fund, set up in 2002                                                                            |
 
-
+<br>
 
 ## Designing a formula
 
@@ -39,7 +39,7 @@ Revenue bases are spread unevenly. Land in a capital city can be worth many time
 
 A charge on land values makes capacity unusually easy to measure, because assessed land values are published. The value choice that remains is how far to equalise: fully, partly or only up to a national minimum.
 
-
+<br>
 
 ## Making, renewing and leaving agreements
 

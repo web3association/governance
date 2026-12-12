@@ -8,7 +8,7 @@ description: >-
 
 Governance is how a community settles who makes each decision, at what level and by what method. The argument developed across these pages starts from the decisions themselves rather than from any one institution, and asks what each decision needs in order to be made well.
 
-
+<br>
 
 ## The argument
 
@@ -23,7 +23,7 @@ Governance is how a community settles who makes each decision, at what level and
 9. **Name who delivers and how mistakes are corrected.** Every authorised decision needs a body responsible for carrying it out, a public record and separate routes to correct facts, challenge how a rule was applied and change the rule itself.
 10. **Hand work to superintelligence only under a mandate.** Superintelligence can take on much of the evidence-led and rule-based work under explicit mandates, staged adoption and confirmation that stays meaningful. People keep the power to pause it and take the work back, and value choices and the review of mistakes stay with people.
 
-
+<br>
 
 ## Five bands from value choice to calculation
 
@@ -37,7 +37,7 @@ Governance is how a community settles who makes each decision, at what level and
 
 The band describes what would settle a question. It does not by itself decide who must authorise the answer: stakes, reversibility and urgency matter too. The bands are explained in [from value choice to calculation](../understanding-public-decisions/from-value-choice-to-calculation.md).
 
-
+<br>
 
 ## What follows from it
 
@@ -45,13 +45,13 @@ The band describes what would settle a question. It does not by itself decide wh
 * Communities can differ on value choices while sharing standards where one answer is needed. See [how to choose the right level](../local-regional-and-national-decisions/how-to-choose-the-right-level.md) and [sharing a decision between levels](../local-regional-and-national-decisions/sharing-a-decision-between-levels.md).
 * Superintelligence changes who can do the analysis, not who has the authority to choose. See [mandates: objectives, limits and when to return to people](../superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md).
 
-
+<br>
 
 ## Where reasonable disagreement remains
 
 People can accept the framework and still disagree about where a particular choice sits, how much local variation a nation can sustain and how quickly decisions should be handed to AI systems. Those questions are treated as open. [Does standardisation reduce discretion or move it?](../evidence-and-open-questions/does-standardisation-reduce-discretion-or-move-it.md) tests the central claim about revenue, and [what the evidence establishes and what remains uncertain](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md) sets out what is known and what is not.
 
-
+<br>
 
 ## How the sections fit together
 

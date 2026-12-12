@@ -9,7 +9,7 @@ description: >-
 
 Nations cooperate in forms that range from loose to binding. Comparing them by four questions shows which suits which problem: what members commit to, who enforces the commitment, how it can be amended and how a member leaves.
 
-
+<br>
 
 ## The main forms
 
@@ -21,7 +21,7 @@ Nations cooperate in forms that range from loose to binding. Comparing them by f
 | Shared agency      | To fund and follow a joint body for a defined task                         | The agency within its mandate, and ultimately its members | By the members, often by qualified majority                | By notice                                                                      | The World Health Organization; the International Commission for the Protection of the Rhine |
 | Supranational body | To accept laws made by majority and interpreted by a common court          | A common court whose rulings bind members                 | Laws by qualified majority, founding treaties by unanimity | By a negotiated exit                                                           | The European Union                                                                          |
 
-
+<br>
 
 ## Choosing a form
 
@@ -34,7 +34,7 @@ The general rule is to use the lightest form that solves the problem.
 
 See [what needs deciding between nations](what-needs-deciding-between-nations.md) for how to tell the kinds of problem apart.
 
-
+<br>
 
 ## Enforcement
 
@@ -46,13 +46,13 @@ Enforcement ranges from weak to strong:
 
 Stronger enforcement makes commitments more credible but asks members to give up more control.
 
-
+<br>
 
 ## Amendment
 
 Requiring every member to agree to each change protects members but can leave an agreement stuck with outdated rules. Requiring only a majority lets an agreement adapt but can bind members who object. Middle routes include amendments that bind only the members who accept them, opt-outs for particular members and tacit acceptance, under which an amendment takes effect on a set date unless enough members object. The International Maritime Organization updates its rules on ship safety in this way.
 
-
+<br>
 
 ## Withdrawal and the obligations that survive it
 

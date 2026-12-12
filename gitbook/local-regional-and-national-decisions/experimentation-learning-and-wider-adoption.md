@@ -8,7 +8,7 @@ description: >-
 
 When communities choose differently, their choices become evidence. A single national policy produces one result with nothing to compare it against. Many regional policies produce many results, and the best of them can spread. In 1932 the US Supreme Court Justice Louis Brandeis described a single state as able to serve as a laboratory for new social and economic policies, an idea that has shaped thinking about federal systems ever since.
 
-
+<br>
 
 ## Examples
 
@@ -18,7 +18,7 @@ When communities choose differently, their choices become evidence. A single nat
 * **Basic income in Finland.** The national government ran a two-year trial in 2017 and 2018, paying a monthly sum to 2,000 randomly chosen unemployed people and comparing them with others.
 * **Women's suffrage in Switzerland.** Some cantons gave women the vote from 1959, well before the federal vote of 1971. The last canton held out until a court ruling in 1990, a reminder that diversity can delay rights as well as advance them, and that some protections must apply everywhere.
 
-
+<br>
 
 ## What makes an experiment informative
 
@@ -30,7 +30,7 @@ When communities choose differently, their choices become evidence. A single nat
 
 Two problems make comparisons between regions harder. Regions that choose a policy may differ from those that do not, so a good result may reflect the region rather than the policy. And people may move in response to a policy, which changes who is being measured.
 
-
+<br>
 
 ## How good ideas spread
 
@@ -40,13 +40,13 @@ Two problems make comparisons between regions harder. Regions that choose a poli
 
 Poor ideas can spread too. Research on how policies spread between places finds that governments copy each other for reasons of fashion and politics as well as evidence, which is why independent evaluation matters.
 
-
+<br>
 
 ## Faster learning
 
 AI systems can analyse results from many communities continuously, point to the differences that matter and help small communities adopt approaches that have worked elsewhere. This could shorten the time between a successful trial and wider adoption from years to months. See [national guidance, regional choice and faster learning](../superintelligence-and-public-decisions/national-guidance-regional-choice-and-faster-learning.md).
 
-
+<br>
 
 ## Limits
 

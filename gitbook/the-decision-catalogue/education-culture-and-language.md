@@ -8,7 +8,7 @@ description: >-
 
 No subject is more dominated by value choices than this one. Which language public life uses, what children are taught to value and which heritage is protected are questions that evidence can inform but not settle. They are also where communities most often want to differ, which makes the case for local and regional choice strongest here.
 
-
+<br>
 
 ## Decisions
 
@@ -23,7 +23,7 @@ No subject is more dominated by value choices than this one. Which language publ
 | EC7 Public funding for arts and culture                     | Allocation; a costed set         | 1–2: what culture a community wants to support         | Local or regional                                        | Representatives, or an arm's-length arts council | The next funding round                  |
 | EC8 Religious or cultural observance in public institutions | Standing rule; one from several  | 1: values about public life                            | Local or regional, within universal protections          | Representatives or residents                     | Courts protect individual rights        |
 
-
+<br>
 
 ## Where the bands could move
 
@@ -31,7 +31,7 @@ No subject is more dominated by value choices than this one. Which language publ
 * Admissions are band 5 only while the criteria are precise. Criteria such as "suitability" bring back judgement and need closer review.
 * Language and observance stay in band 1. Evidence about costs and effects should inform these choices but will not end the disagreement.
 
-
+<br>
 
 ## Related pages
 

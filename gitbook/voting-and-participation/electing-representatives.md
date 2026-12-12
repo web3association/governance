@@ -9,7 +9,7 @@ description: >-
 
 How an assembly is elected decides who sits in it. Electoral systems differ in three main ways: whether each place has its own representative, how closely seats match votes, and how far voters choose individual candidates rather than parties.
 
-
+<br>
 
 ## The main systems
 
@@ -22,7 +22,7 @@ How an assembly is elected decides who sits in it. Electoral systems differ in t
 | Mixed-member proportional | Voters elect a local member and vote for a party. Party seats top up the local results so the overall result is proportional                   | Germany; New Zealand since 1996                                                                                                   |
 | Proportional approval     | Voters approve any number of candidates, and seats are shared so that groups of like-minded voters are represented in proportion to their size | Devised by Thorvald Thiele and Lars Edvard Phragmén in the 1890s; versions have been used in Sweden to share seats within parties |
 
-
+<br>
 
 ## How they compare
 
@@ -37,13 +37,13 @@ How an assembly is elected decides who sits in it. Electoral systems differ in t
 
 Larger districts make any proportional system more proportional. Many countries also set a minimum share of the vote a party needs to win seats, such as Germany's 5%, to limit fragmentation.
 
-
+<br>
 
 ## Choosing a system
 
 Choosing an electoral system is largely a value choice about what representation means, informed by evidence on how each system performs. Because sitting representatives benefit from the current rules, the choice is better made with citizens involved. British Columbia's citizens' assembly recommended the single transferable vote in 2004, and Ontario's recommended mixed-member proportional representation in 2007, though voters rejected that proposal by 63% to 37%. New Zealand changed its system after two referendums in 1992 and 1993.
 
-
+<br>
 
 ## Proportional approval without parties
 

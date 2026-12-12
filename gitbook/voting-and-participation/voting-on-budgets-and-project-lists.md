@@ -9,7 +9,7 @@ description: >-
 
 Participatory budgets ask residents to choose several projects that together fit within a budget. The counting rule matters a great deal, because the most common rule lets a majority take everything.
 
-
+<br>
 
 ## The problem with simple approval totals
 
@@ -17,7 +17,7 @@ The usual method asks residents to approve the projects they support, then funds
 
 Consider a town of 100 voters with a budget of 100,000. Sixty voters live in the north and approve only northern projects. Forty live in the south and approve only southern projects. There are ten northern and ten southern projects, each costing 10,000. Every northern project has 60 approvals and every southern project 40, so all ten northern projects are funded and the south, with 40% of the voters, gets nothing.
 
-
+<br>
 
 ## The method of equal shares
 
@@ -30,7 +30,7 @@ The method has been used in practice:
 
 The method can leave some money unspent, so it is usually paired with a rule for completing the budget.
 
-
+<br>
 
 ## Other counting rules
 
@@ -42,7 +42,7 @@ The method can leave some money unspent, so it is usually paired with a rule for
 | Knapsack voting        | Each voter builds their own budget within the limit, and projects are ranked by how many budgets include them | Voters face the same trade-offs as the budget-setter   |
 | Points                 | Each voter spreads a set number of points across projects                                                     | Strength of preference counts                          |
 
-
+<br>
 
 ## Choosing a rule
 

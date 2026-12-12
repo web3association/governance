@@ -9,7 +9,7 @@ description: >-
 
 People who think a decision is wrong need a route to have it looked at again. Different problems need different routes. A wrong fact needs correcting, a rule applied wrongly needs an appeal, and a rule that is itself unfair needs changing by those with the authority to change it. Mixing these up wastes time and leaves real problems unresolved.
 
-
+<br>
 
 ## Three kinds of problem
 
@@ -19,13 +19,13 @@ People who think a decision is wrong need a route to have it looked at again. Di
 | A rule was applied wrongly | Appeal to a tribunal, court or ombudsman                                                        | The person affected, sometimes with support from others | The decision is overturned or remade, sometimes with compensation |
 | The rule itself is unfair  | A petition, representatives, a citizens' initiative or a court where the rule breaks higher law | Anyone, often with a minimum number of supporters       | The rule is changed for everyone                                  |
 
-
+<br>
 
 ## Correcting facts
 
 Many errors are simple: a wrong address, a missed payment or an income counted twice. The deciding body should correct these quickly and without cost, and tell the person what was changed. Where a decision was made by an automated system, the person should be able to reach a human who can correct the record. See [automated decisions in government](../governance-in-practice/automated-decisions-in-government.md).
 
-
+<br>
 
 ## Appeals
 
@@ -35,7 +35,7 @@ Many errors are simple: a wrong address, a missed payment or an income counted t
 
 An appeal should be decided by someone independent of the original decision-maker, within a set time, and the person should be told the reasons.
 
-
+<br>
 
 ## Changing an unfair rule
 
@@ -46,7 +46,7 @@ An appeal should be decided by someone independent of the original decision-make
 
 When appeals show that a rule produces unfair results, the appeal body should be able to refer the rule to those who can change it, so that one person's case can help others.
 
-
+<br>
 
 ## Keeping the routes open
 

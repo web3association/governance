@@ -9,7 +9,7 @@ description: >-
 
 Most public decisions can be taken within a nation. A smaller set cannot, because their effects cross borders or because they only work if nations agree. Identifying that set matters in both directions: leaving these questions to each nation fails the people affected, while moving other questions to the international level takes decisions away from the people best placed to make them.
 
-
+<br>
 
 ## Questions that need international answers
 
@@ -21,13 +21,13 @@ Most public decisions can be taken within a nation. A smaller set cannot, becaus
 * **Security.** Arms control, alliances and the prevention of war.
 * **Risks of advanced AI.** The development of the most capable AI systems, where one nation's choices can affect everyone. Early steps include the Bletchley Declaration of 2023 and the Council of Europe's convention on AI, opened for signature in 2024.
 
-
+<br>
 
 ## Questions that usually do not
 
 Most choices about schools, culture, language, local land use, service levels and the rates of charges on bases that cannot move need no international agreement. Moving them to the international level would remove autonomy and weaken accountability without solving any problem that crosses borders. The tests in [how to choose the right level](../local-regional-and-national-decisions/how-to-choose-the-right-level.md) apply between nations as they do within them.
 
-
+<br>
 
 ## Two kinds of problem
 
@@ -38,7 +38,7 @@ Most choices about schools, culture, language, local land use, service levels an
 
 Telling these apart decides which [form of international cooperation](forms-of-international-cooperation.md) is needed. Coordination problems need little more than agreement on the answer. Collective action problems need agreements that are hard to break.
 
-
+<br>
 
 ## Recognise where rules can coexist, agree where they cannot
 
@@ -46,7 +46,7 @@ Where different national rules can sit side by side, nations can simply recognis
 
 Where rules cannot coexist, nations need a binding agreement. A dam on a shared river reduces the water reaching the countries downstream, and no amount of recognition solves that.
 
-
+<br>
 
 ## Three questions for every agreement
 

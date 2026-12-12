@@ -8,7 +8,7 @@ description: >-
 
 Security decisions carry the highest stakes and often the greatest urgency. They are where the temptation to bypass ordinary checks is strongest, and where clear rules agreed in advance matter most.
 
-
+<br>
 
 ## Decisions
 
@@ -23,14 +23,14 @@ Security decisions carry the highest stakes and often the greatest urgency. They
 | SE7 Individual immigration decisions                    | Individual case; yes or no       | 4–5 under published rules                            | National           | An agency                                                                      | A tribunal                                        |
 | SE8 Treaties and alliances                              | Agreement; yes or no             | 1–3: values, interests and evidence                  | National           | The executive negotiates, representatives ratify                               | The terms of the treaty and withdrawal procedures |
 
-
+<br>
 
 ## Where the bands could move
 
 * Emergency decisions should move down the scale before any emergency arrives, by agreeing who may act, within what limits and for how long. See [emergency powers and the return to ordinary authority](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md).
 * Individual immigration decisions move to band 5 when rules are precise, but the people affected still need a human route of appeal.
 
-
+<br>
 
 ## Related pages
 

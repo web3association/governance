@@ -9,7 +9,7 @@ description: >-
 
 Flexible delegation is the mechanism behind [delegative democracy](../governance-systems/delegative-democracy.md). This page sets out the rules that make it workable: what can be delegated, to whom, for how long and with which safeguards.
 
-
+<br>
 
 ## Delegating by subject
 
@@ -17,32 +17,32 @@ A voter can pass their vote on one subject to one person and on another subject 
 
 When a proposal is put on the agenda, an independent clerk tags it with one or more codes. The tags are published and can be challenged before the vote opens.
 
-
+<br>
 
 ## Ranked and weighted delegates
 
 * **Ranked delegates.** A voter lists back-ups. If their first delegate does not vote, the vote passes to the second, then the third. If none votes, it lapses.
 * **Weighted delegates.** A voter splits their vote, for example half to each of two delegates, so as not to depend on one person.
 
-
+<br>
 
 ## Personal override
 
 A voter can always vote directly on any question. Their own vote then replaces the delegate's use of it for that question only. The delegate's vote counts for everyone else who delegated to them.
 
-
+<br>
 
 ## Expiry and review
 
 Delegations expire after a set period, such as two years, unless renewed. Voters receive reminders and can see each delegate's full voting record at any time.
 
-
+<br>
 
 ## Conflicts of interest
 
 Delegates declare their interests. When a proposal affects a delegate personally, the votes delegated to them pass to each voter's next delegate, or lapse, while the delegate can still cast their own vote.
 
-
+<br>
 
 ## Limits on concentration
 
@@ -50,7 +50,7 @@ Delegates declare their interests. When a proposal affects a delegate personally
 * **Extra disclosure** for delegates above a lower threshold.
 * **Short chains.** A delegate can pass votes on at most once or twice, and loops are cancelled so the vote returns to the voter.
 
-
+<br>
 
 ## When a proposal spans two subjects
 
@@ -63,7 +63,7 @@ Delegates declare their interests. When a proposal affects a delegate personally
 
 A sensible default is to split the vote, let voters choose their own rule, and notify them when a proposal spans their delegations so they can vote directly if they wish.
 
-
+<br>
 
 ## Privacy and coercion
 

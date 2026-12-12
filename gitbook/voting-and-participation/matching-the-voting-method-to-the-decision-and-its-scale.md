@@ -8,7 +8,7 @@ description: >-
 
 Three facts about a decision point to a suitable voting method: the shape of the choice, its band on the scale from value choice to calculation, and the number of people voting.
 
-
+<br>
 
 ## The shape of the choice
 
@@ -23,7 +23,7 @@ Three facts about a decision point to a suitable voting method: the shape of the
 
 See [the shape of a choice](../understanding-public-decisions/the-shape-of-a-choice.md) for how to tell the shapes apart.
 
-
+<br>
 
 ## The band
 
@@ -32,7 +32,7 @@ See [the shape of a choice](../understanding-public-decisions/the-shape-of-a-cho
 * **Mixed judgements (band 3)** often work best when a citizens' assembly prepares the options and voters decide.
 * **Evidence-led decisions and rule application (bands 4 and 5)** are usually not put to a vote at all. See [when should a decision go to a vote?](when-should-a-decision-go-to-a-vote.md)
 
-
+<br>
 
 ## The number of voters
 
@@ -40,7 +40,7 @@ See [the shape of a choice](../understanding-public-decisions/the-shape-of-a-cho
 * **A town or region.** Approval and the method of equal shares work well, and results can be counted locally.
 * **A nation.** Simple ballots, totals that can be added up across polling places and strong audits matter most.
 
-
+<br>
 
 ## Recommendations by level
 
@@ -53,7 +53,7 @@ See [the shape of a choice](../understanding-public-decisions/the-shape-of-a-cho
 | Changing founding rules                           | Referendum by simple majority, with a waiting period before repeating | Referendum, with a majority of towns as well as voters | Referendum, with a majority of regions as well as voters |
 | Setting a number, such as a cap on a local charge | Median of proposed figures, or representatives                        | Representatives                                        | Representatives                                          |
 
-
+<br>
 
 ## Principles
 

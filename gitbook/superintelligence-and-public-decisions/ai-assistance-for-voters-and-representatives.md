@@ -9,7 +9,7 @@ description: >-
 
 AI assistants can read every proposal, summarise the evidence and explain how each option would affect a particular person. That could make informed participation far easier. It also raises new questions about how far an assistant should go in acting for someone, and what representatives are for when analysis costs almost nothing.
 
-
+<br>
 
 ## Three levels of assistance
 
@@ -21,7 +21,7 @@ AI assistants can read every proposal, summarise the evidence and explain how ea
 
 Casting a ballot for someone is a form of delegation, and should follow the same rules as delegating to a person: explicit, revocable, limited by subject and open to review. See [flexible delegation](../voting-and-participation/flexible-delegation.md).
 
-
+<br>
 
 ## Risks
 
@@ -31,13 +31,13 @@ Casting a ballot for someone is a form of delegation, and should follow the same
 * **Coercion.** Someone who controls a voter's assistant could control their vote. Voters should always be able to vote directly, and to change or withdraw the assistant's permissions privately.
 * **Disengagement.** Voters who hand every decision to an assistant may stop paying attention to public life. Assistants should alert voters to decisions likely to matter to them.
 
-
+<br>
 
 ## Mapping views across a community
 
 AI can also help communities understand their own views. In Taiwan, the vTaiwan process used Pol.is, an online tool that groups participants by their responses to short statements, to find common ground on how to regulate ride-hailing services such as Uber. Tools like this can show representatives where agreement already exists and where disagreement is real.
 
-
+<br>
 
 ## What representatives do when analysis is cheap
 

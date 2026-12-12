@@ -9,7 +9,7 @@ description: >-
 
 Every public decision does one of a small number of things. Knowing which it is tells you how long the decision lasts, whom it binds and what kind of process suits it.
 
-
+<br>
 
 ## Seven things a decision can do
 
@@ -25,7 +25,7 @@ Every public decision does one of a small number of things. Knowing which it is 
 
 Most of what people call politics happens in the first four forms. Most of what public bodies do every day happens in the last two.
 
-
+<br>
 
 ## One question, several forms
 
@@ -39,7 +39,7 @@ Each calls for a different process. A formula deserves careful debate and a revi
 
 Forms also change over time. An allocation can become a standing rule when a community agrees a funding formula, such as a fixed sum per pupil. A run of individual cases can harden into a rule when officials follow precedent.
 
-
+<br>
 
 ## Why the form matters
 
@@ -48,13 +48,13 @@ Forms also change over time. An allocation can become a standing rule when a com
 * **What kind of challenge fits.** An individual case is challenged on its facts or on how the rule was applied. A standing rule is challenged by asking for it to be changed. See [challenging a decision or changing a rule](../delivery-accountability-and-review/challenging-a-decision-or-changing-a-rule.md).
 * **Who should decide.** Founding rules need the widest consent. Delivery belongs with a named body that can be held to account. See [carrying out a public decision](../delivery-accountability-and-review/carrying-out-a-public-decision.md).
 
-
+<br>
 
 ## Layers within one decision
 
 A large reform usually contains several forms at once: a framework to adopt, parameters to set within it and cases to administer under it. Each layer can sit at a different level of government and a different point between value choice and calculation. [How agreed rules narrow future decisions](how-agreed-rules-narrow-future-decisions.md) follows the layers through a single reform.
 
-
+<br>
 
 ## Recording the form
 

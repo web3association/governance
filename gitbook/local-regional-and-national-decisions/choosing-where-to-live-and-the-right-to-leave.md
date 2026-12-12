@@ -8,7 +8,7 @@ description: >-
 
 When communities make different choices, people can choose among them. The freedom to leave protects people from communities that treat them badly and puts pressure on every community to govern well. But not everyone can move, and the cost of leaving should shape how a community decides.
 
-
+<br>
 
 ## Leaving and speaking up
 
@@ -16,7 +16,7 @@ In 1970 the economist Albert Hirschman described two responses open to anyone un
 
 The economist Charles Tiebout argued in 1956 that when towns offer different mixes of services and charges, people reveal their preferences by choosing where to live. This is often called voting with your feet.
 
-
+<br>
 
 ## What moving can and cannot do
 
@@ -34,7 +34,7 @@ Moving cannot:
 
 Within a nation, the freedom to move between regions is usually a universal protection.
 
-
+<br>
 
 ## Who cannot easily move
 
@@ -47,7 +47,7 @@ Within a nation, the freedom to move between regions is usually a universal prot
 
 Because of these limits, the freedom to leave cannot be the only protection people have.
 
-
+<br>
 
 ## How the cost of leaving shapes decisions
 
@@ -60,13 +60,13 @@ Because of these limits, the freedom to leave cannot be the only protection peop
 
 The principle is simple: the harder it is to leave, the stronger the protections, the wider the consent and the greater the caution a decision needs. Rules about the most capable AI systems, which may affect everyone with no possibility of exit, therefore need the most care of all.
 
-
+<br>
 
 ## Moving and land values
 
 When a community governs well, more people want to live there and land values rise. Owners of land gain from good government without paying for it, and newcomers pay for it through higher prices and rents. A charge on land values returns part of that gain to the community that created it. How such a charge works is covered by [Land](https://land.economy2.org).
 
-
+<br>
 
 ## Keeping leaving possible
 
