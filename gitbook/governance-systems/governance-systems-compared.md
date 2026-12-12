@@ -9,7 +9,7 @@ description: >-
 
 Five systems of decision-making are in wide use or under serious trial. None is best for every decision. Comparing them on the same five tests shows what each does well and where each needs support from the others.
 
-
+<br>
 
 ## The five tests
 
@@ -19,7 +19,7 @@ Five systems of decision-making are in wide use or under serious trial. None is 
 * **Cost of taking part:** how much time and effort the system asks of ordinary people.
 * **Resistance to capture:** how hard it is for a small, organised group to turn the system to its own ends.
 
-
+<br>
 
 ## Comparison
 
@@ -31,7 +31,7 @@ Five systems of decision-making are in wide use or under serious trial. None is 
 | [Citizens' assemblies](citizens-assemblies-and-sortition.md)          | A randomly selected sample                             | Comes from a fair sample, not from consent               | Members learn a subject in depth            | Members are not re-elected, so openness matters most | Low for most people, high for members    | Random selection is hard to capture, but agenda-setting and briefing can be           |
 | [Expert agencies](expert-agencies-and-independent-bodies.md)          | Appointed specialists                                  | Comes from a mandate set by elected bodies               | High within a narrow field                  | Through the mandate, published reasons and review    | Very low                                 | Exposed to capture by the interests they oversee                                      |
 
-
+<br>
 
 ## Matching systems to decisions
 
@@ -45,7 +45,7 @@ The band of a decision is the best guide to which system suits it:
 
 See [from value choice to calculation](../understanding-public-decisions/from-value-choice-to-calculation.md) for the bands.
 
-
+<br>
 
 ## Systems work best together
 

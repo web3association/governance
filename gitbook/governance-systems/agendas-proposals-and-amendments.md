@@ -8,7 +8,7 @@ description: >-
 
 Before anyone votes, someone decides what the question is and which options appear. That power over the agenda can shape the result as much as the counting rule does. A fair system spreads it, so that no single person or body controls which choices people are allowed to make.
 
-
+<br>
 
 ## Why the agenda matters
 
@@ -17,7 +17,7 @@ Before anyone votes, someone decides what the question is and which options appe
 * **The default.** If no proposal passes, the status quo usually wins, which gives an advantage to whoever benefits from it.
 * **Gatekeeping.** A committee that never schedules a proposal can kill it without a vote.
 
-
+<br>
 
 ## Who can put a question on the agenda
 
@@ -29,7 +29,7 @@ Before anyone votes, someone decides what the question is and which options appe
 | Citizens' assembly   | A random sample chooses or frames questions                 | The permanent citizens' council of the German-speaking Community of Belgium                                                   |
 | Automatic trigger    | A rule reopens a question when a condition is met           | A review when revenue falls well short of its target                                                                          |
 
-
+<br>
 
 ## Offering alternatives and amending
 
@@ -38,13 +38,13 @@ Before anyone votes, someone decides what the question is and which options appe
 * **The single-subject rule.** Many US states require each ballot measure to deal with one subject, so that an unpopular change cannot be hidden inside a popular one.
 * **Sending a decision back.** Voters should be able to reject all the options and ask for better ones. See [expressive voting for public decisions](../voting-and-participation/expressive-voting-for-public-decisions.md).
 
-
+<br>
 
 ## When proposals become abundant
 
 AI tools make drafting proposals cheap. A town could soon face hundreds of well-written proposals instead of a handful. The bottleneck then shifts from producing options to shortlisting them fairly. This needs clear rules for which proposals advance, voting methods that can handle many options and safeguards against flooding the agenda. See [matching the voting method to the decision and its scale](../voting-and-participation/matching-the-voting-method-to-the-decision-and-its-scale.md).
 
-
+<br>
 
 ## Principles for a fair agenda
 

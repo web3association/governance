@@ -8,7 +8,7 @@ description: >-
 
 Some decisions cannot wait for a vote: a flood, an epidemic or an attack. Emergency powers let a small number of people act quickly. The danger is that powers granted for an emergency outlast it. The Roman Republic limited its emergency dictators to six months. In Germany, emergency decrees under Article 48 of the Weimar constitution were used to suspend civil liberties in 1933 and helped to dismantle the republic.
 
-
+<br>
 
 ## Agreeing the rules in advance
 
@@ -19,7 +19,7 @@ Emergency powers should be set out before any emergency, while no one knows who 
 * **How long the powers last** before they must be renewed.
 * **Who can end them**, including a body other than the one using them.
 
-
+<br>
 
 ## What continues during an emergency
 
@@ -31,7 +31,7 @@ Emergency powers should be set out before any emergency, while no one knows who 
 | Public record   | Every emergency decision and its reasons are recorded and published, if not at once then soon after                                                                                                                                                                                         |
 | The legislature | Representatives can still meet, remotely if necessary, and vote to end the emergency                                                                                                                                                                                                        |
 
-
+<br>
 
 ## Ending an emergency mandate
 
@@ -40,7 +40,7 @@ Emergency powers should be set out before any emergency, while no one knows who 
 * **Proportionality.** Each measure is lifted as soon as the danger it addresses has passed, not only when the whole emergency ends.
 * **Independent review** of every emergency after it ends, published, to learn what worked and to check that powers were not misused.
 
-
+<br>
 
 ## Emergencies and AI systems
 

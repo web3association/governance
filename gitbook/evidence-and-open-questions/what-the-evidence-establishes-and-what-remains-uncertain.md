@@ -9,7 +9,7 @@ description: >-
 
 Proposals for how public decisions are made rest on claims of very different strength. Some are well established, some are contested and some have not been tested at all. Setting out which is which, and what would count against each claim, helps readers judge the proposals and shows where more evidence is needed.
 
-
+<br>
 
 ## Well established
 
@@ -22,7 +22,7 @@ Proposals for how public decisions are made rest on claims of very different str
 | People over-rely on automated recommendations                               | Studies of automation bias in aviation, medicine and administration                     | Reviewers catching errors at the same rate with or without a recommendation                        |
 | Automated decisions at scale can cause mass harm when appeals are weak      | The Dutch childcare benefits scandal and Robodebt                                       | Large automated systems running for years with errors caught and corrected quickly                 |
 
-
+<br>
 
 ## Contested
 
@@ -33,7 +33,7 @@ Proposals for how public decisions are made rest on claims of very different str
 | Local and regional decisions improve services    | Many successful local experiments that others later adopted                          | Other studies find wider inequality between areas and duplicated costs                                                                                         |
 | Standard revenue rules reduce political conflict | Formula-based systems in several countries                                           | Disputes may move into valuations and formulas. See [does standardisation reduce discretion or move it?](does-standardisation-reduce-discretion-or-move-it.md) |
 
-
+<br>
 
 ## Untested
 
@@ -44,7 +44,7 @@ Proposals for how public decisions are made rest on claims of very different str
 | AI can safely act within mandates on evidence-led public decisions | Narrow automated systems, with mixed records                                                                       | Staged trials with measures published in advance, as set out in [from advice to authorised action](../superintelligence-and-public-decisions/from-advice-to-authorised-action.md) |
 | AI assistants help voters make better-informed choices             | Tools that map opinion, such as Pol.is in Taiwan, and small studies of AI summaries                                | Trials comparing voters with and without assistants on knowledge and satisfaction                                                                                                 |
 
-
+<br>
 
 ## Keeping the evidence up to date
 

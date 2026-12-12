@@ -9,7 +9,7 @@ description: >-
 
 The shape of a choice is the form of the options on offer: one proposal to accept or reject, a list to pick from, a number to set or a set of projects to fund. Whatever the subject, the shape limits which ballots and counting methods can work.
 
-
+<br>
 
 ## Five shapes
 
@@ -23,13 +23,13 @@ The shape of a choice is the form of the options on offer: one proposal to accep
 
 The methods are compared in [voting methods compared](../voting-and-participation/voting-methods-compared.md).
 
-
+<br>
 
 ## Shape and form are different things
 
 The shape describes the options. [What a decision does](what-a-decision-does.md) describes the effect. A standing rule can be put to a yes-or-no vote, and an allocation can be a costed set or a single number. Both need recording, because together they decide the process. A standing rule decided by yes or no still needs a review date. A number decided once a year still needs a fair way to choose who proposes it.
 
-
+<br>
 
 ## Framing changes the shape
 
@@ -41,7 +41,7 @@ Many disputes are really about how a question is framed:
 
 Whoever frames the question shapes the answer, which is why agenda rights need rules of their own. See [agendas, proposals and amendments](../governance-systems/agendas-proposals-and-amendments.md).
 
-
+<br>
 
 ## Shape and scale
 

@@ -9,7 +9,7 @@ description: >-
 
 In delegative democracy, sometimes called liquid democracy, each person can vote directly on any question or pass their vote to someone they trust. Delegations can be made subject by subject, changed at any time and, in some versions, passed on again by the delegate. The aim is to combine the legitimacy of direct democracy with the expertise of representation.
 
-
+<br>
 
 ## How it differs from electing a representative
 
@@ -21,7 +21,7 @@ In delegative democracy, sometimes called liquid democracy, each person can vote
 | Weight            | One seat each                     | Equal to the number of votes delegated                               |
 | Override          | Not possible between elections    | The voter can vote directly on any question, overriding the delegate |
 
-
+<br>
 
 ## When a delegation gives legitimate authority
 
@@ -35,7 +35,7 @@ A delegate's authority is legitimate when it rests on choices that each voter ca
 
 Under these conditions a delegate's authority can be closer to continuing consent than an election held every few years.
 
-
+<br>
 
 ## Trials so far
 
@@ -45,7 +45,7 @@ Under these conditions a delegate's authority can be closer to continuing consen
 
 These trials were small, and none has been used to govern a town, region or nation.
 
-
+<br>
 
 ## Risks
 
@@ -54,7 +54,7 @@ These trials were small, and none has been used to govern a town, region or nati
 * **Inattention.** Delegations may be left in place long after a delegate stops deserving them. Reminders and automatic expiry after a set time help.
 * **Complexity.** Voters need to understand where their vote has gone.
 
-
+<br>
 
 ## What it changes for representatives
 

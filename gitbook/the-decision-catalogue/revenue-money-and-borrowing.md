@@ -8,7 +8,7 @@ description: >-
 
 Revenue decisions show most clearly how lasting rules narrow later choices. Choosing the bases is a weighty, rare decision. Under a standard framework of charges on land, money and network coins, much of what follows becomes valuation and arithmetic.
 
-
+<br>
 
 ## Decisions
 
@@ -27,7 +27,7 @@ Revenue decisions show most clearly how lasting rules narrow later choices. Choo
 
 Taxes on network coins are set by each network's own governance and are not public decisions in this sense.
 
-
+<br>
 
 ## Where the bands could move
 
@@ -35,7 +35,7 @@ Taxes on network coins are set by each network's own governance and are not publ
 * A holding charge on the national currency has distributional effects, so its goals and limits stay with representatives even when an agency sets the rate.
 * Discretion that leaves rate-setting can reappear in valuation methods and harm measurements. See [does standardisation reduce discretion or move it?](../evidence-and-open-questions/does-standardisation-reduce-discretion-or-move-it.md)
 
-
+<br>
 
 ## Related pages
 

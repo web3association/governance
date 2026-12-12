@@ -8,7 +8,7 @@ description: >-
 
 A referendum puts one question to every voter. How the question is worded, what happens if it fails and the rules on turnout and majorities can matter as much as voters' views. Each rule creates incentives, and some of them work against the purpose of the vote.
 
-
+<br>
 
 ## Question wording
 
@@ -16,13 +16,13 @@ A referendum puts one question to every voter. How the question is worded, what 
 * **One subject per question.**
 * **Clear consequences.** Voters should know what will happen under each result before they vote.
 
-
+<br>
 
 ## The status quo and multi-option choices
 
 In a two-option referendum, one option is usually the status quo. When there are several ways to change, a single vote between the status quo and one alternative can mislead. New Zealand used two stages instead. In 1992 voters were asked whether to change the voting system and which alternative they preferred. In 1993 the favoured alternative, mixed-member proportional representation, was put against the existing system and won with 53.9%.
 
-
+<br>
 
 ## Thresholds and the incentives they create
 
@@ -35,13 +35,13 @@ In a two-option referendum, one option is usually the status quo. When there are
 | Electorate threshold | The yes vote must reach a set share of all registered voters | Similar to an approval quorum                                                           | Scotland in 1979: 51.6% voted yes, but only 32.9% of the electorate, short of the required 40%                  |
 | Double majority      | A majority of voters and a majority of regions               | Protects smaller regions                                                                | Swiss constitutional amendments                                                                                 |
 
-
+<br>
 
 ## Repeat votes
 
 A referendum that can be repeated every year settles nothing, while one that can never be revisited binds future generations. A waiting period before the same question can be asked again balances the two. For decisions that are hard to reverse, a second, confirming vote on the final terms can also help.
 
-
+<br>
 
 ## Recommendations
 

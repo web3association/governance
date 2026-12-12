@@ -9,7 +9,7 @@ description: >-
 
 An institution is captured when it serves a narrow group rather than the public it was set up for. Capture rarely needs bribery. It usually works through ordinary channels: who sets the agenda, who is appointed, who wins contracts and which evidence is heard. In 1971 the economist George Stigler argued that industries often shape the regulation meant to control them so that it serves their own interests.
 
-
+<br>
 
 ## Channels of capture
 
@@ -22,7 +22,7 @@ An institution is captured when it serves a narrow group rather than the public 
 | Selective evidence      | Only studies supporting a preferred outcome are considered      | Evidence funded by interested parties; contrary studies left out                     |
 | Lobbying                | Interested groups have more access than the public              | Many private meetings; few public consultations                                      |
 
-
+<br>
 
 ## Defences
 
@@ -34,13 +34,13 @@ An institution is captured when it serves a narrow group rather than the public 
 * **Evidence standards** requiring decision-makers to publish all the evidence they considered, including studies that point the other way, and who funded each.
 * **Members chosen by lot**, as in citizens' assemblies, who are hard to target in advance. See [citizens' assemblies and sortition](../governance-systems/citizens-assemblies-and-sortition.md).
 
-
+<br>
 
 ## Detecting capture
 
 Capture is easier to prevent than to prove. Useful signs include outcomes that consistently favour one group, a gap between what residents say they want and what the institution does, and evidence that only ever points one way. AI systems can scan public records for these patterns across many institutions, but a pattern should lead to an independent investigation, not to an automatic conclusion.
 
-
+<br>
 
 ## Capture of AI systems
 

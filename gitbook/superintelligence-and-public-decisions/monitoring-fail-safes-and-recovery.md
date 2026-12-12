@@ -9,7 +9,7 @@ description: >-
 
 Any system given authority will sometimes fail. What matters is that failures are noticed quickly, that harm is limited and that the community can return to another way of deciding. Planning for failure before a system is given authority is far easier than improvising once something has gone wrong.
 
-
+<br>
 
 ## Who watches outcomes
 
@@ -18,7 +18,7 @@ Any system given authority will sometimes fail. What matters is that failures ar
 * **Affected people** report problems through a simple route and can see what happened to their report.
 * **The public** sees results published regularly, including results for different groups.
 
-
+<br>
 
 ## What triggers a pause
 
@@ -35,13 +35,13 @@ Triggers should be set in advance, so that pausing a system does not depend on s
 
 Financial markets use a similar approach. Stock exchanges have circuit breakers that halt trading automatically when prices fall sharply, a measure introduced in the United States after the crash of October 1987.
 
-
+<br>
 
 ## Reaching a human review
 
 Anyone affected by a decision should be able to ask for it to be reviewed by a person with authority to change it. The route should be free, quick and simple, and should not require the person to understand how the system works. The reviewer should see the system's reasons and be able to correct the underlying record. See [challenging a decision or changing a rule](../delivery-accountability-and-review/challenging-a-decision-or-changing-a-rule.md).
 
-
+<br>
 
 ## Keeping the ability to recover
 

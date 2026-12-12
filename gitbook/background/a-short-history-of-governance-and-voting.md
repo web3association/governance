@@ -8,7 +8,7 @@ description: >-
 
 People have argued about who should decide, and how, for as long as communities have existed. Many ideas that seem new, such as choosing decision-makers by lot or ranking candidates, have long histories. Knowing where they came from helps explain why they were adopted, abandoned or revived.
 
-
+<br>
 
 ## Assemblies and selection by lot
 
@@ -16,7 +16,7 @@ In Athens in the fifth and fourth centuries BC, citizens could attend the assemb
 
 Later republics also used lot. From 1268 Venice chose its head of state, the doge, through rounds that alternated between lot and election, making it hard for any one faction to control the outcome.
 
-
+<br>
 
 ## Representative government
 
@@ -24,7 +24,7 @@ Later republics also used lot. From 1268 Venice chose its head of state, the dog
 * **Consent of the governed.** The American and French revolutions in the late 18th century made the consent of the people the basis of authority, but still limited the vote to men, and usually to property owners.
 * **Extending the vote.** Over the 19th and 20th centuries the vote was gradually widened. New Zealand gave women the vote in national elections in 1893, and the United Kingdom gave women the vote on the same terms as men in 1928 and abolished its last extra votes in 1948.
 
-
+<br>
 
 ## The mathematics of voting
 
@@ -34,7 +34,7 @@ Later republics also used lot. From 1268 Venice chose its head of state, the dog
 * **Approval voting** was named and analysed in the 1970s by Robert Weber, Steven Brams, Peter Fishburn and others.
 * **Proportional budgeting rules**, including the method of equal shares, were developed around 2020.
 
-
+<br>
 
 ## Direct democracy and its revival
 
@@ -42,7 +42,7 @@ Later republics also used lot. From 1268 Venice chose its head of state, the dog
 * **Participatory budgeting.** Porto Alegre began participatory budgeting in 1989, and the idea spread to thousands of cities around the world.
 * **Selection by lot.** Planning cells in Germany and citizens' juries in the United States brought back selection by lot in the 1970s, and citizens' assemblies applied it to constitutional questions, notably in British Columbia in 2004 and Ireland from 2012.
 
-
+<br>
 
 ## Digital participation
 

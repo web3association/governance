@@ -9,7 +9,7 @@ description: >-
 
 The catalogue lists the main kinds of decision that every political community makes, grouped into ten subjects. It is the lookup table for the rest of these pages: when another page needs to say what kind of decision something is, it points here.
 
-
+<br>
 
 ## The ten subjects
 
@@ -26,7 +26,7 @@ The catalogue lists the main kinds of decision that every political community ma
 | SE   | [Security, emergencies and external relations](security-emergencies-and-external-relations.md)         | Defence, policing, emergencies, borders and relations with others           | 1–5           |
 | PA   | [Public administration and oversight](public-administration-and-oversight.md)                          | Public roles, appointments, procurement, audit and performance              | 2–5           |
 
-
+<br>
 
 ## How to read an entry
 
@@ -41,7 +41,7 @@ Every subject page uses the same table:
 
 The entries describe a typical arrangement, not a single correct one. Each subject page ends with the assumptions that would move its entries between bands.
 
-
+<br>
 
 ## What the codes are for
 
@@ -49,7 +49,7 @@ The codes let people delegate by subject, for example passing every RV decision 
 
 A code names a task. It does not grant anyone authority over it. Authority comes from a mandate or a delegation that people have chosen to give. See [flexible delegation](../voting-and-participation/flexible-delegation.md) and [mandates: objectives, limits and when to return to people](../superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people.md).
 
-
+<br>
 
 ## Patterns across the subjects
 
@@ -58,7 +58,7 @@ A code names a task. It does not grant anyone authority over it. Authority comes
 * **Education, culture and language** are dominated by value choices and vary most between communities.
 * **Every subject contains individual cases**, and every individual case needs a route of appeal.
 
-
+<br>
 
 ## How the catalogue relates to other pages
 

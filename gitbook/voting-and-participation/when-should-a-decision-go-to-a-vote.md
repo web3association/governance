@@ -9,7 +9,7 @@ description: >-
 
 Digital tools and AI assistants are making votes cheaper to hold and easier to understand. That raises a question older democracies rarely faced: if a vote costs almost nothing to run, which decisions should still go to one? The answer depends on what the decision does, not on what voting costs.
 
-
+<br>
 
 ## Decisions that need public authorisation
 
@@ -20,7 +20,7 @@ Digital tools and AI assistants are making votes cheaper to hold and easier to u
 
 These can be authorised directly, by a vote of residents, or indirectly, by representatives whom residents elect. Either way, the authority comes from the people affected.
 
-
+<br>
 
 ## Decisions better settled another way
 
@@ -32,7 +32,7 @@ These can be authorised directly, by a vote of residents, or indirectly, by repr
 | One person's case                        | A court, tribunal or agency                             | A vote on one person invites prejudice                                                                                                                                                   |
 | An urgent decision                       | Emergency powers agreed in advance, reviewed afterwards | There is no time for a vote. See [emergency powers and the return to ordinary authority](../delivery-accountability-and-review/emergency-powers-and-the-return-to-ordinary-authority.md) |
 
-
+<br>
 
 ## Why cheaper voting does not mean voting on everything
 
@@ -42,7 +42,7 @@ These can be authorised directly, by a vote of residents, or indirectly, by repr
 * **Some questions have right answers.** A vote on whether a bridge design is safe can produce the wrong one.
 * **Lasting rules lose their value** if they are reopened every year. See [how agreed rules narrow future decisions](../understanding-public-decisions/how-agreed-rules-narrow-future-decisions.md).
 
-
+<br>
 
 ## A simple test
 

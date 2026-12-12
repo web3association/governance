@@ -8,7 +8,7 @@ description: >-
 
 Decisions about land and the physical environment combine long-lasting value choices with heavy technical work. They often impose concentrated costs on a few people, such as those living next to a new road, for benefits spread across many. Some, such as shared rivers and pollution that crosses borders, cannot be settled by one community alone.
 
-
+<br>
 
 ## Decisions
 
@@ -24,7 +24,7 @@ Decisions about land and the physical environment combine long-lasting value cho
 | LE8 Building on floodplains                  | Standing rule; numbers             | 3: acceptable risk, using expert flood maps                       | Regional                                           | Representatives                                       | Appeal                                    |
 | LE9 Shared rivers and cross-border pollution | Agreement; several from many       | 2–3: shares of a common resource                                  | International                                      | A treaty between the countries affected               | Agreed dispute resolution                 |
 
-
+<br>
 
 ## Where the bands could move
 
@@ -32,7 +32,7 @@ Decisions about land and the physical environment combine long-lasting value cho
 * Pollution limits move towards band 4 once people agree how much risk is acceptable. The acceptable level itself stays a value choice.
 * Major infrastructure stays a mixed judgement, because the people who bear its costs are rarely the people who gain most.
 
-
+<br>
 
 ## Related pages
 

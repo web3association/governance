@@ -9,7 +9,7 @@ description: >-
 
 Every decision in [the catalogue](../the-decision-catalogue/the-decision-catalogue-at-a-glance.md) has a usual level, but the reasons behind each placement come from the same five tests. A good default is to start at the lowest level that could take the decision and move it up only when one of the tests fails. This default is known as subsidiarity.
 
-
+<br>
 
 ## Five tests
 
@@ -23,7 +23,7 @@ Every decision in [the catalogue](../the-decision-catalogue/the-decision-catalog
 
 The first test matters most. When the people who decide, the people who pay and the people affected are the same, decisions tend to be both fair and careful. Economists call this match fiscal equivalence.
 
-
+<br>
 
 ## When the tests disagree
 
@@ -35,7 +35,7 @@ The tests often point in different directions. Then the answer is usually not on
 
 [Sharing a decision between levels](sharing-a-decision-between-levels.md) sets out the ways of dividing a decision like this.
 
-
+<br>
 
 ## Three examples
 
@@ -43,13 +43,13 @@ The tests often point in different directions. Then the answer is usually not on
 * **Rules for building on floodplains.** Flood risk crosses town boundaries and the maps need specialist skills, but the acceptable level of risk is partly a local choice. A region suits it, using expert maps.
 * **Rules for the most capable AI systems.** The effects cross borders, the knowledge is specialised and a single answer is needed to stop a race to the bottom. These rules belong at national level and, increasingly, at international level. See [what needs deciding between nations](../international-governance/what-needs-deciding-between-nations.md).
 
-
+<br>
 
 ## Who decides the level?
 
 Placing decisions is itself a decision, and an important one: whoever controls it can take powers from other levels one at a time. For this reason the division of powers belongs in a constitution, with changes needing the consent of the levels affected and an independent court to settle disputes. See [ways of dividing power within a nation](ways-of-dividing-power-within-a-nation.md).
 
-
+<br>
 
 ## Common mistakes
 

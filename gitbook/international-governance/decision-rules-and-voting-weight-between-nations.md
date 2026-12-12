@@ -9,7 +9,7 @@ description: >-
 
 Once nations agree to decide together, they must also agree how. Two questions arise: how large a majority a decision needs, and how much weight each nation's vote carries. The answers reflect different views of whom international decisions represent: nations as equals, or the people within them.
 
-
+<br>
 
 ## How large a majority
 
@@ -23,7 +23,7 @@ Once nations agree to decide together, they must also agree how. Two questions a
 
 In the European Union's double majority, a blocking minority must include at least four member states, so that the few largest cannot block a decision on population alone. Switzerland uses a double majority within a nation: constitutional amendments need a majority of voters and a majority of cantons.
 
-
+<br>
 
 ## How much weight each nation carries
 
@@ -39,7 +39,7 @@ Several arrangements sit between these:
 * **Square-root weighting.** In 1946 the mathematician Lionel Penrose showed that when representatives vote on behalf of nations, giving each nation weight in proportion to the square root of its population gives every citizen roughly equal influence over the result. A version was proposed for the European Union in 2004.
 * **Two chambers.** One chamber represents nations or states equally and the other represents people, as in the US Congress and the Swiss Federal Assembly.
 
-
+<br>
 
 ## Why these answer different questions
 
@@ -51,7 +51,7 @@ Each weighting answers a different question:
 
 No single rule satisfies all three, which is why double majorities and two chambers are common. A useful guide is to match the weighting to what the decision does. Rules that bind individuals directly lean towards weighting by population. Agreements among nations over a shared resource lean towards equal states. Decisions about spending pooled money lean towards contribution, limited so that no single member can block everything.
 
-
+<br>
 
 ## Protecting members who are outvoted
 

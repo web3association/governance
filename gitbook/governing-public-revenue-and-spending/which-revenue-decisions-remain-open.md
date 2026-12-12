@@ -9,7 +9,7 @@ description: >-
 
 [Tax](https://tax.economy2.org), [Land](https://land.economy2.org) and [Money](https://money.economy2.org) set out a standard framework of recurring charges: a charge on land values, a holding charge on the national currency and charges on network coins, with corrective taxes on measured harms. Under a framework like this, much of the argument that fills a typical budget debate turns into calculation. Some choices remain, and they are among the most important a community makes.
 
-
+<br>
 
 ## Three stages, and spending
 
@@ -22,7 +22,7 @@ description: >-
 
 Charges on network coins are set by each network's own governance rather than by public bodies, so they sit outside these stages.
 
-
+<br>
 
 ## What a standard framework settles
 
@@ -31,7 +31,7 @@ Charges on network coins are set by each network's own governance rather than by
 * **Openings for lobbying.** Special exemptions are harder to win when every bill follows from the same published rules.
 * **Room for automation.** Bills that follow from published rules and accepted data can be issued by automated systems, with a human route of appeal.
 
-
+<br>
 
 ## What remains open
 
@@ -42,7 +42,7 @@ Charges on network coins are set by each network's own governance rather than by
 5. **How the revenue is used.** Spending on services, paying dividends or both is a choice for people. See [how communities allocate public funds](how-communities-allocate-public-funds.md).
 6. **Sharing between communities.** Areas with high land values raise far more than others from the same rate. See [sharing revenue between communities](sharing-revenue-between-communities.md).
 
-
+<br>
 
 ## Where discretion can hide
 
@@ -55,7 +55,7 @@ Choices that leave rate-setting can reappear elsewhere: in valuation methods, in
 
 [Does standardisation reduce discretion or move it?](../evidence-and-open-questions/does-standardisation-reduce-discretion-or-move-it.md) looks at the evidence on how far this happens.
 
-
+<br>
 
 ## Who decides each stage
 

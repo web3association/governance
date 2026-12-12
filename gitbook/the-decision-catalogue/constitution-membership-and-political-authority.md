@@ -8,7 +8,7 @@ description: >-
 
 These decisions create the framework within which every other decision is made. They are rare, hard to reverse and binding on people who did not vote for them, so they need the widest consent of any decisions in the catalogue.
 
-
+<br>
 
 ## Decisions
 
@@ -23,7 +23,7 @@ These decisions create the framework within which every other decision is made. 
 | CO7 Creating a public institution and its mandate            | Standing rule; yes or no         | 2–3: purpose is a choice, design is partly evidence             | The level whose powers it uses                                      | Representatives                                                 | Review of the mandate at a set date              |
 | CO8 Leaving a federation or union                            | Founding rule; yes or no         | 1: self-determination                                           | The community seeking to leave, with terms negotiated with the rest | A referendum on a clear question, then negotiation              | A procedure agreed in advance                    |
 
-
+<br>
 
 ## Where the bands could move
 
@@ -31,7 +31,7 @@ These decisions create the framework within which every other decision is made. 
 * The division of powers moves towards band 3 when there is good evidence about which level can deliver a service, but it never becomes a pure calculation, because autonomy is valued for its own sake.
 * Procedures for creating, merging or leaving a community are best agreed before any particular case arises, when no one knows which side of the question they will be on.
 
-
+<br>
 
 ## Related pages
 

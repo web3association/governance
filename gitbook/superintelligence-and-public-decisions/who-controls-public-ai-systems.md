@@ -9,7 +9,7 @@ description: >-
 
 A public AI system is only as accountable as the people who control it. If a supplier can change how it behaves without notice, or withdraw it altogether, the community that relies on it has given away part of its authority. Control should be decided as carefully as the mandate itself.
 
-
+<br>
 
 ## Five kinds of control
 
@@ -21,7 +21,7 @@ A public AI system is only as accountable as the people who control it. If a sup
 | Replace      | Who can switch to a different system?                  | The operating body, without needing the supplier's permission          |
 | Keep running | Who can keep the system running if the supplier stops? | The operating body, with the model and data held where it can use them |
 
-
+<br>
 
 ## Risks of depending on frontier models controlled from abroad
 
@@ -33,7 +33,7 @@ The most capable models are developed by a small number of companies in a few co
 * **Conflicting obligations.** A supplier may be required by the laws of its own country to act against the community's interests.
 * **Lock-in.** Data, processes and skills built around one system make switching costly.
 
-
+<br>
 
 ## Public and open alternatives
 
@@ -46,7 +46,7 @@ The most capable models are developed by a small number of companies in a few co
 
 Many communities will combine these, using open or public models for decisions that need full control and frontier models for advice where a failure would be less serious.
 
-
+<br>
 
 ## Contract terms that protect control
 

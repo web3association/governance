@@ -12,7 +12,7 @@ Each decision belongs at the lowest level that can take it well. Local and regio
 
 Superintelligence could take on much of the evidence-led and rule-based work. The aim is to let it do so under mandates that people set, check and can withdraw, while value choices and the review of mistakes stay with people.
 
-
+<br>
 
 ## What is covered
 
@@ -32,7 +32,7 @@ Superintelligence could take on much of the evidence-led and rule-based work. Th
 * **Background:** A short history of governance and voting.
 * **Resources:** Connections to related resources, a glossary, and sources and further reading.
 
-
+<br>
 
 ## What is not covered
 

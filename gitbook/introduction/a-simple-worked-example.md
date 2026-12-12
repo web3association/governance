@@ -11,7 +11,7 @@ A market town of 40,000 people sits in a region of about a million. The last bus
 
 The example follows that complaint through every stage of a public decision. The same steps apply to almost any decision a community makes.
 
-
+<br>
 
 ## Splitting the question
 
@@ -24,13 +24,13 @@ The complaint looks like one decision but contains several:
 
 Each part has a different answer to who should decide and how a mistake can be corrected.
 
-
+<br>
 
 ## Deciding at the right level
 
 The region runs the bus network and sets a minimum service for every town. The town may pay for more than the minimum from its own budget. National rules require accessible vehicles and stops. Nobody needs a national vote on bus times in one town, and the town cannot lower the accessibility floor that protects disabled passengers everywhere.
 
-
+<br>
 
 ## Choosing between projects
 
@@ -38,7 +38,7 @@ The town puts £600,000 a year into a participatory budget. Residents can approv
 
 Some residents delegated their transport votes to a neighbour who drives buses for a living. One of them disagrees with her and votes directly, which overrides the delegation for that decision only.
 
-
+<br>
 
 ## Designing the timetable
 
@@ -46,7 +46,7 @@ The region gives its timetabling system a mandate: at least one bus an hour unti
 
 For the first month the AI-built timetable runs alongside one drawn up by the region's planners, and both are published. Representatives confirm the switch only after comparing them.
 
-
+<br>
 
 ## When the service falls short
 
@@ -58,7 +58,7 @@ Three months later, buses to the eastern estate stop running after 9pm. The publ
 
 If residents think the standard itself is too low, that is a fourth route: asking the town to change the rule, not appealing against how it was applied.
 
-
+<br>
 
 ## The decision in summary
 

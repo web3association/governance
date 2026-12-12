@@ -9,7 +9,7 @@ description: >-
 
 Each specific public choice sits somewhere on a scale. At one end are pure value choices, which only collective preference can settle. At the other are calculations, which follow from a published rule and accepted inputs. Placing a choice on that scale means asking one question: what would settle it?
 
-
+<br>
 
 ## The five bands
 
@@ -21,13 +21,13 @@ Each specific public choice sits somewhere on a scale. At one end are pure value
 | 4. Evidence-led under agreed goals | Expert analysis within a mandate                                | Site valuations, corrective rates set by measured harm, the cheapest timetable that meets an agreed standard               |
 | 5. Rule application or calculation | Applying a published rule to accepted inputs                    | Rate × assessed value, a holding charge on a ledger balance, payments under an agreed formula                              |
 
-
+<br>
 
 ## Place the choice, not the policy area
 
 Policy areas contain every band. Transport includes a value choice about whether to close a town centre to cars, a mixed judgement about acceptable congestion, evidence-led work on signal timing and a calculation of fares under an agreed tariff. Saying that transport is technical, or that it is political, hides these differences. The band belongs to a specific choice that is still open.
 
-
+<br>
 
 ## Give a reason and name what would move it
 
@@ -39,7 +39,7 @@ Every placement should come with a reason and the assumption that would change i
 
 Recording the reason makes the placement open to challenge, which is the main protection against a value choice being dressed up as a technical one.
 
-
+<br>
 
 ## What the band does not decide
 
@@ -51,13 +51,13 @@ The band describes what would settle a question. It does not decide on its own w
 
 Stakes, reversibility and urgency complete the picture. See [stakes, reversibility and urgency](stakes-reversibility-and-urgency.md).
 
-
+<br>
 
 ## Choices move between bands
 
 Choices move down the scale when a community adopts a lasting rule. Once a formula sets a rate, the yearly rate moves from band 2 or 3 to band 5, and the remaining argument is about the formula. Choices move up the scale when evidence breaks down or values change: a valuation method that keeps producing results people reject, or a formula whose assumptions no longer hold. [How agreed rules narrow future decisions](how-agreed-rules-narrow-future-decisions.md) covers how to decide when to reopen a settled choice.
 
-
+<br>
 
 ## Three common mistakes
 

@@ -2,7 +2,7 @@
 
 Governance connects to related resources on three websites. Each connection below points to a shared question where reading the linked pages deepens the picture.
 
-
+<br>
 
 ## Politics2
 
@@ -10,7 +10,7 @@ Governance connects to related resources on three websites. Each connection belo
 * [**Law**](https://law.politics2.org) sets out the protections that could apply everywhere, where each kind of law belongs and what a majority vote can and cannot settle. Read it alongside [how to choose the right level](../local-regional-and-national-decisions/how-to-choose-the-right-level.md) and [checks, balances and minority protection](../governance-systems/checks-balances-and-minority-protection.md) for the limits within which every governance system works.
 * [**Identity**](https://identity.politics2.org) covers how people prove they are eligible to vote, how each person is counted once and how credentials keep a ballot separate from the voter. Read it alongside [secret ballots, verifiable counts and coercion](../voting-and-participation/secret-ballots-verifiable-counts-and-coercion.md) and [flexible delegation](../voting-and-participation/flexible-delegation.md) for the identity side of voting and delegation.
 
-
+<br>
 
 ## Economy2
 
@@ -19,13 +19,13 @@ Governance connects to related resources on three websites. Each connection belo
 * [**Tax**](https://tax.economy2.org) proposes taxes on land, money and network coins alongside natural resource and corrective taxes, with tests for which level should levy each. Read it alongside [how to choose the right level](../local-regional-and-national-decisions/how-to-choose-the-right-level.md) and [sharing revenue between communities](../governing-public-revenue-and-spending/sharing-revenue-between-communities.md) for how those levels shape who decides about public money.
 * [**Contributionism**](https://docs.contributionism.io) applies self-determination to organisations, including direct, delegated and representative decision-making within them. Read it alongside [delegative democracy](../governance-systems/delegative-democracy.md) and [who votes and with what weight](../voting-and-participation/who-votes-and-with-what-weight.md) to see why tools that suit organisations, where membership is chosen, need adapting for political communities.
 
-
+<br>
 
 ## Web3 Treasuries
 
 * [**Governance**](https://governance.web3treasuries.org) designs voting and delegation for Web3 networks, including expressive approval voting with decision disapprovals and voting power weighted by tax contributions. Read it alongside [expressive voting for public decisions](../voting-and-participation/expressive-voting-for-public-decisions.md) and [who votes and with what weight](../voting-and-participation/who-votes-and-with-what-weight.md) to see which ideas carry over to political communities and why weighted voting does not.
 
-
+<br>
 
 ## Each case stands on its own
 

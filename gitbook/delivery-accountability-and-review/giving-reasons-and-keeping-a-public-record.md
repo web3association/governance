@@ -8,7 +8,7 @@ description: >-
 
 A decision that cannot be checked cannot be challenged or improved. Publishing the reasons for a decision, the evidence behind it and how each representative voted lets residents see whether it was made properly, and lets later decision-makers learn from it. Sweden's Freedom of the Press Act of 1766 was among the first laws to give the public a right to see official documents, and most democracies now have freedom of information laws.
 
-
+<br>
 
 ## What to publish
 
@@ -26,7 +26,7 @@ A decision that cannot be checked cannot be challenged or improved. Publishing t
 
 Why the value choice should be stated separately is explained in [separating the value choice from the evidence](../understanding-public-decisions/separating-the-value-choice-from-the-evidence.md).
 
-
+<br>
 
 ## What can stay private
 
@@ -36,7 +36,7 @@ Why the value choice should be stated separately is explained in [separating the
 
 Exemptions should be narrow, time-limited and decided by someone other than the body that wants to withhold the information.
 
-
+<br>
 
 ## Making the record usable
 
@@ -45,7 +45,7 @@ Exemptions should be narrow, time-limited and decided by someone other than the 
 * **Machine-readable data**, so that residents, journalists and AI assistants can analyse it.
 * **Permanent records**, kept after a decision is replaced, so that later reviews can see what was known at the time.
 
-
+<br>
 
 ## Why reasons improve decisions
 

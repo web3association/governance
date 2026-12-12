@@ -8,7 +8,7 @@ description: >-
 
 A citizens' assembly is a group of residents chosen at random to examine a question in depth and reach a view. Selection by lot, known as sortition, was used for most public offices in ancient Athens. It has returned in recent decades as a way to bring careful, representative deliberation into modern democracy.
 
-
+<br>
 
 ## How an assembly works
 
@@ -19,7 +19,7 @@ A citizens' assembly is a group of residents chosen at random to examine a quest
 
 Members are usually paid for their time, so that people who could not otherwise afford to take part can do so.
 
-
+<br>
 
 ## Inform, recommend or decide
 
@@ -31,7 +31,7 @@ Members are usually paid for their time, so that people who could not otherwise 
 
 Most assemblies recommend. Binding decisions by a small random group raise questions of consent that a vote by everyone, or by elected representatives, does not.
 
-
+<br>
 
 ## Where assemblies help most
 
@@ -39,7 +39,7 @@ Most assemblies recommend. Binding decisions by a small random group raise quest
 * **Questions on which representatives have a conflict of interest**, such as electoral reform. British Columbia's assembly recommended a new voting system in 2004.
 * **Long-term questions** that elections tend to neglect, such as climate policy. France's Citizens' Convention for Climate made 149 proposals in 2020.
 
-
+<br>
 
 ## Limits and safeguards
 

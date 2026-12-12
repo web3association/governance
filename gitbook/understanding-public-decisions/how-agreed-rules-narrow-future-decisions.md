@@ -9,7 +9,7 @@ description: >-
 
 Each time a community adopts a lasting rule, it replaces many future arguments with one. This is how most of the work of government becomes routine, and why the quality of a few foundational choices matters so much.
 
-
+<br>
 
 ## Three layers of a rule
 
@@ -25,7 +25,7 @@ Three examples show the layers at work:
 * **A school funding formula.** Adopting it means agreeing to fund schools per pupil with extra weight for need. Setting parameters means choosing the weights. Administering it means counting pupils and paying schools.
 * **A bus service standard.** Adopting it means agreeing that every town gets a minimum evening service. Setting parameters means choosing how late and how often. Administering it means designing timetables and enforcing contracts.
 
-
+<br>
 
 ## Why lasting rules help
 
@@ -35,7 +35,7 @@ Three examples show the layers at work:
 * **Attention for real choices.** Time saved on recurring arguments can go to the value choices that remain.
 * **Room for automation.** A published rule with accepted inputs can be applied by a machine, with a human route of appeal.
 
-
+<br>
 
 ## What lasting rules cost
 
@@ -43,7 +43,7 @@ Three examples show the layers at work:
 * **Locked-in mistakes.** A rule can outlive its purpose or rest on assumptions that stop holding.
 * **Discretion that moves rather than disappears.** Arguments that once happened over rates can move into definitions, valuations and exemptions. [Does standardisation reduce discretion or move it?](../evidence-and-open-questions/does-standardisation-reduce-discretion-or-move-it.md) tests how far this happens.
 
-
+<br>
 
 ## Deciding when to reopen a rule
 
@@ -55,7 +55,7 @@ A settled rule should be neither reopened every year nor left untouched forever.
 4. **Trigger conditions.** The rule reopens automatically if an outcome crosses a threshold, such as revenue falling well short of its target.
 5. **Petition thresholds.** Residents can force reconsideration if enough of them ask.
 
-
+<br>
 
 ## Exceptions without erosion
 

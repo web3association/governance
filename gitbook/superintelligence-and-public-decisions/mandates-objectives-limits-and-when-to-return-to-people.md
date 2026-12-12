@@ -9,7 +9,7 @@ description: >-
 
 A mandate is the authority given to an agency or AI system to act on a community's behalf. It sets out what the system should aim for, what it must not do and when it must hand a decision back to people. Writing a mandate is itself a set of value choices, and the most important ones are often hidden in the wording of the objective.
 
-
+<br>
 
 ## Objectives make value choices
 
@@ -22,13 +22,13 @@ Measures also change behaviour once they become targets. Goodhart's law, named a
 * **Published**, with the trade-offs between measures stated.
 * **Reviewed** when results show the system meeting its measures but missing its purpose.
 
-
+<br>
 
 ## Naming a task does not grant authority
 
 Asking an AI system to "manage the water network" does not give it authority to raise charges, cut off customers or decide who gets priority in a drought. Each of those is a separate decision. A mandate should list what the system may decide, and anything not listed stays with people. Authority should be granted explicitly, never assumed from the task.
 
-
+<br>
 
 ## What a mandate should contain
 
@@ -43,7 +43,7 @@ Asking an AI system to "manage the water network" does not give it authority to 
 | Expiry          | When the mandate ends unless renewed                                     |
 | Control         | Who can change, pause or end the mandate                                 |
 
-
+<br>
 
 ## When to return a decision to people
 
