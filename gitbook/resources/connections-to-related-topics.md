@@ -1,4 +1,4 @@
-# Connections to related resources
+# Connections to related topics
 
 Governance connects to related topics on three websites. Each connection below points to a shared question where reading the linked pages deepens the picture.
 
