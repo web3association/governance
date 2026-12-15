@@ -6,10 +6,6 @@ description: >-
 
 # Common questions
 
-Short answers to the questions most often raised. Each one links to the page that explains the point in full.
-
-<br>
-
 ## Now that voting is cheap, why not vote on everything?
 
 Cheap voting removes one cost but not the others. Most people lack the time to study every question, turnout falls when votes are frequent, and many decisions turn on evidence or on applying a rule rather than on preference. Votes are most valuable for value choices and for authorising the rules that settle everything else. See [when should a decision go to a vote?](../voting-and-participation/when-should-a-decision-go-to-a-vote.md)

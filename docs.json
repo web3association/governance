@@ -12,18 +12,14 @@
     "default": "dark"
   },
   "navigation": {
-    "groups": [
-      {
-        "group": "Governance",
-        "pages": [
-          "overview",
-          "foreword-and-disclaimers"
-        ]
-      },
+    "pages": [
+      "overview",
+      "scope",
+      "foreword-and-disclaimers",
       {
         "group": "Introduction",
         "pages": [
-          "introduction/governance-at-a-glance",
+          "introduction/the-argument-in-brief",
           "introduction/a-simple-worked-example",
           "introduction/common-questions"
         ]
@@ -190,7 +186,7 @@
     },
     {
       "source": "/governance/introduction/governance-at-a-glance",
-      "destination": "/introduction/governance-at-a-glance"
+      "destination": "/introduction/the-argument-in-brief"
     },
     {
       "source": "/governance/introduction/a-simple-worked-example",
