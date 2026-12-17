@@ -11,7 +11,7 @@
 * **Governance systems:** Direct, representative and delegative democracy, citizens' assemblies, expert agencies, checks and balances, agendas, and how to combine them at each level.
 * **Voting and participation:** When a decision should go to a vote, equal voting weight, voting methods, referendums, elections, budget voting, flexible delegation, secret ballots and how to match a method to a decision.
 * **Delivery, accountability and review:** Carrying out a decision, keeping a public record, following public money, challenging a decision or changing a rule, capture and emergency powers.
-* **Superintelligence and public decisions:** Which decisions AI could take on, mandates, staged adoption, meaningful human confirmation, fail-safes, control of public AI systems and AI help for voters and representatives.
+* **Superintelligence:** Which decisions AI could take on, mandates, staged adoption, meaningful human confirmation, fail-safes, control of public AI systems and AI help for voters and representatives.
 * **Worked examples:** Five decisions put to the test, and a town or region moving to new arrangements in stages.
 * **Governance in practice:** Direct democracy in Switzerland, participatory budgeting, citizens' assemblies, voting reforms and automated decisions in government.
 * **Evidence and open questions:** What the evidence establishes, and whether standardisation reduces discretion or moves it elsewhere.
